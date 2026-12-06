@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2026-12-06 · Daily Codex Task Board</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Daily Codex Task Board</a>
+    </header>
+    <div class="app-shell">
+      <aside class="agent-sidebar">
+        <nav class="agent-tabs" aria-label="Agents"><a aria-current="page" href="../index.html"><strong>Codex</strong><span>Codex automation agent</span></a><a  href="../workbuddy.html"><strong>WorkBuddy</strong><span>WorkBuddy automation agent</span></a></nav>
+      </aside>
+      <main><section class="page-title">
+      <p class="eyebrow">Day</p>
+      <h1>2026-12-06</h1>
+      <p class="lede">1 Codex automation result recorded.</p>
+    </section>
+    <div class="run-grid"><article class="run-card">
+      <div class="run-card-header">
+        <div>
+          <a class="task-link" href="../tasks/niche-profit-industry.html">每日小众赚钱行业科普</a>
+          <p class="meta-line"><span>Date</span><a href="../days/2026-12-06.html">2026-12-06</a></p>
+        </div>
+        <span class="status success">Success</span>
+      </div>
+      <p class="summary">今天科普面向海外小型 SaaS/软件团队的 Feature Flag（功能开关）发布治理与上线前 QA 服务，属于中国境内可远程承接的海外市场。它适合以客户授权的测试环境、固定旗标组和证据化交接做 OPC/数字游民试单，但不代替客户作生产发布决策、事故值守或安全合规认证。</p>
+      <div class="details">## 行业是什么、为什么小众
+
+Feature Flag（功能开关）让软件团队能在不重新部署全部代码的情况下，按环境、目标群体或规则启用、逐步放量、关闭一个功能。今天讨论的不是代开发或代运维，而是为使用 Unleash、LaunchDarkly 等工具的小型 SaaS/软件团队做一次固定范围的发布治理与上线前 QA：盘点旗标命名和所有者，核对 dev/staging/production 的配置差异，编写开关开启与关闭两态测试矩阵，检查测试账号定向、审批/变更请求、回滚说明和交接证据。
+
+它小众，因为处在产品发布、QA、DevOps 和权限治理的交界：开发团队常会配置功能开关，却未必有独立人员复核“关态是否仍能正常工作、生产是否误放量、谁能改、如何回退”。Unleash 的官方文档明确，旗标在不同环境可拥有不同配置；其变更请求可以按环境设置审批要求。OpenFeature 也将功能开关的求值接口抽象为可由不同厂商实现的标准接口。
+
+## 目标市场、客户与需求场景
+
+这是“中国境内可做的海外市场”，首选英语工作环境中的小型 B2B SaaS、开发者工具、独立软件工作室和有 1–3 个产品环境的远程团队。客户通常已有工程师和功能开关工具，只是缺少发布前的第二人复核。典型场景包括：
+
+1. 新功能要从 staging 灰度推至 production，需验证开/关两态和目标规则；
+2. 团队积累了无人负责的旧旗标，担心错误启用、配置漂移或无法回滚；
+3. 产品经理希望上线留有审批、责任人、测试账号和回滚说明，而不是把生产启停交给临时聊天消息；
+4. 已有 Unleash/LaunchDarkly 等平台，需要把环境、权限、测试用例和交接材料整理成可复核的小包。
+
+客户、产品负责人/工程负责人、服务方 QA、以及客户指定的生产审批人是典型参与方。服务方不接收“帮我直接开启生产”或 7×24 事故响应的委托。
+
+## 如何运作：限定工作流
+
+1. 双方书面确认旗标清单、环境、测试范围、交付物、时区和客户最终审批人；服务方优先用只读权限、测试项目或短期权限。
+2. 客户提供脱敏旗标清单、现有发布说明和测试账号；服务方建立“旗标—负责人—环境—默认值—定向条件—回滚人”的台账，不下载真实用户名单、日志或长期令牌。
+3. 在 dev/staging 或客户指定的隔离范围，分别测试关闭、开启及约定的定向状态；记录 URL、构建版本、环境、预期/实际结果和截图/录屏证据。
+4. 服务方提交配置差异、遗留旗标、权限/审批缺口和回滚演练清单；生产启停、审批和紧急回滚均由客户指定负责人最终确认、执行并承担责任。
+5. 到验收日交付测试矩阵、问题台账、复测记录和删除/撤权确认；不保留客户配置、令牌或测试数据。
+
+## 盈利模式与克制的收益口径
+
+可按“单项目、单环境、固定旗标组、一次复测”报价，也可把旧旗标盘点与季度发布检查做成有限次维护包；收费来自发布前 QA、配置治理文档和复测工时，而非按上线成功、转化率或事故减少抽成。
+
+作为海外市场的可核验报价参照，Upwork 官方的 QA Engineer 页面列出的历史合同常见时薪为 US$20–60；这只是通用 QA 的平台区间，不是本细分服务的行业均价，也不能保证获客或成交。按 2026-12-06 中国银行美元现汇卖出价 100 美元兑人民币 670.50 元粗算，约为人民币 134–403 元/小时，实际到账还会受平台费、收款行费用、汇率和税费影响。新手更适合先把试单限定为 1 个环境、3–5 个旗标、一次复测，以实际工时倒推固定项目价；没有客户时收入可以为零。
+
+成本包括获客平台费、合同/收款成本、测试设备或浏览器环境、工具订阅、非重叠时区沟通、返工、纳税和信息安全措施。任何“保证不出事故、提高转化、零回滚、节省多少人力”的表述都不应写入报价。
+
+## 入门门槛
+
+技能：英文技术沟通，HTTP/浏览器基础，测试用例与缺陷记录，理解 feature flag 的环境、默认值、定向、审批和回滚概念；会读平台文档，但不需要代替客户编写核心业务代码。设备/软件：电脑、稳定网络、浏览器隔离配置、表格/文档工具、客户提供的测试账号和协作工具即可。
+
+资质与资金：这不是中国法律规定必须持特定牌照才能做的通用软件 QA/文档交付，但不得把服务包装为渗透测试、安全审计、隐私/税务法律意见或平台认证。固定资产轻；主要投入是学习平台、建立测试矩阵模板和用自建 demo/开源工具练习。获客可从 Upwork 等允许的远程服务平台、英文作品页、开发者社区的公开内容，或已有软件外包客户转介开始；须遵守具体平台的账户、付款、禁绕过与知识产权规则。
+
+## 跨境获客、交付、收款、税务与数据边界
+
+跨境获客可通过合规平台或独立英文服务页，以“customer-authorized feature-flag release QA”描述固定范围，展示的案例只能用自建 demo、开源示例或书面授权后的脱敏材料。合同至少写明：工作范围、测试环境、最小权限、客户为生产变更最终决定者、验收标准、保密、数据删除、知识产权、付款币种/费用承担和时区响应边界。
+
+远程交付优先用客户自己的工单、共享文档和短期测试账户；不索取长期 Admin/API token，不导出用户定向属性、可识别日志或客户源代码。LaunchDarkly 的资料明确 context 数据可能包含姓名、邮箱等个人信息；因而应使用测试账号和合成属性，并将上下文中的个人信息视为默认禁止访问，而非“测试数据”。涉及个人信息时，客户应确定其收集、处理和跨境安排的合法基础；服务方只在获授权的最小范围内处理，不提供法律结论。中国《个人信息保护法》要求个人信息处理者采取必要措施保障境外接收方达到法定保护标准，不能把数据传输风险忽略为普通远程协作。
+
+收款可按平台托管或双方约定的合规跨境收款方式办理，并保留合同、工作记录、结算和费用凭证；不代收客户资金。中国境内税务居民个人从境内和境外取得所得均须依规纳税；国家税务总局说明，居民个人取得境外所得通常应在次年 3 月 1 日至 6 月 30 日自行申报。实际所得性质、主体、服务发生地、增值税/发票与外汇手续取决于具体事实，应向主管税务机关、会计或税务专业人士确认，不能承诺“海外客户必然免税”。
+
+语言门槛是英文阅读、异步书面沟通和简洁测试报告；时区门槛是客户生产发布窗口可能在中国夜间。初期应只承诺约定重叠时段和异步更新，不接无边界的 on-call。
+
+## 为什么适合或不完全适合 OPC/数字游民
+
+适合 OPC：交付物可模板化（台账、两态测试矩阵、问题单、回滚清单和验收包），固定资产轻，且能从小旗标组和测试环境试单。它不完全适合一个人长期承担大型团队的生产发布或安全责任：功能逻辑复杂、需写自动化测试、涉及支付/医疗/未成年人或必须全天候事故响应时，应由客户内部团队或专业供应商主导。
+
+数字游民适配度较高：盘点、文档、测试和复测可以异步远程完成。限制是机密配置、可靠网络、私密工作环境和时区；在公共场所处理客户账户、等待深夜生产窗口、或无法保障加密设备的人不适合接此类单。
+
+## 主要风险、合规注意事项与不适合人群
+
+主要风险是误改生产定向、配置漂移、过宽权限、真实用户上下文泄露、把 QA 报告误说成安全认证，以及跨境合同/税务/平台规则理解错误。Unleash 官方文档指出 SDK API key 决定可读取哪个环境配置，说明权限和环境隔离是交付的核心，而不是形式检查。
+
+以下客户/服务者不适合：要求服务方代持长期管理员密钥、要求直接操作生产但拒绝书面确认、想用真实敏感人群做试验、要求保证业务指标、拒绝限定时区，或希望借功能开关规避平台审核、消费者保护、地区限制或数据保护义务。服务方应拒绝任何伪造测试、绕过审批、隐藏日志、违法收集/处理个人信息的要求。
+
+## 新手低成本验证步骤
+
+1. 用 Unleash 开源版或本地 demo 构建 dev/staging 两环境、3 个虚构旗标和测试账号，完成“关闭/开启/定向”三态测试矩阵、回滚清单和问题台账；不连接真实客户数据。
+2. 写一页英文固定范围服务说明：仅测试客户授权范围；客户负责生产变更与审批；不接长期 token、真实用户属性、事故值守、安全/合规认证；明确时区和一次复测上限。
+3. 找一支愿意提供测试环境的小型开源/独立软件团队，先做一次低范围有偿或试点 QA；以客户确认的验收记录核算工时，再调整范围、合同、报价和权限清单。
+
+## 点评 Agent 审稿
+
+独立点评 Agent 结论为“建议通过”。中国境内承接海外市场适配度 4/5；OPC/一人公司适配度 4/5；数字游民适配度 4/5（配置、测试矩阵、交接可远程，但生产窗口须配合客户时区）；合规风险中；跨境执行风险中。审稿认为本报告按单项目/单环境/固定旗标组讨论报价、列出税费和工具/非工作时段成本且未承诺结果，收益口径克制；Unleash、LaunchDarkly、OpenFeature 与中国官方税务/个人信息保护来源足以支撑关键事实，来源可信度高。
+
+最该补充或提醒的一句话：仅在客户提供的测试项目或最小生产权限下工作，生产启停、审批、定向规则及紧急回滚均由客户指定负责人最终确认和执行。
+
+## 关键核验来源
+
+- Unleash Docs，《Environments》：https://docs.getunleash.io/concepts/environments
+- Unleash Docs，《Change requests》：https://docs.getunleash.io/concepts/change-requests
+- Unleash Docs，《Feature flags》：https://docs.getunleash.io/concepts/feature-flags
+- OpenFeature，《Provider specification》：https://openfeature.dev/specification/sections/providers/
+- LaunchDarkly Docs，《Contexts list》：https://launchdarkly.com/docs/home/flags/contexts-list
+- 国家税务总局，《中华人民共和国个人所得税法》：https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3970366/content.html
+- 国家税务总局，《个人所得税法》办税指引：https://12366.chinatax.gov.cn/bzds/078/078-5-1.html
+- 中央网信办，《中华人民共和国个人信息保护法》：https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm
+- Upwork，《QA Engineer Hourly Rates》：https://www.upwork.com/hire/qa-engineers/cost/
+- 中国银行，《外汇牌价》：https://www.boc.cn/sourcedb/whpj/</div>
+      <div class="run-meta">
+        <p class="meta-line"><span>Started</span>06/12/2026, 15:57</p><p class="meta-line"><span>Finished</span>06/12/2026, 16:03</p><p class="meta-line"><span>Duration</span>6m</p><p class="meta-line"><span>File</span><code>runs/2026-12-06/niche-profit-industry.json</code></p>
+      </div>
+      <div class="labels"><span>daily</span><span>industry</span><span>income-education</span><span>china</span><span>opc</span><span>digital-nomad</span><span>overseas-market</span><span>global</span><span>saas</span><span>software-qa</span></div>
+      <div class="subsection next-steps"><h3>Next steps</h3><ul><li>用本地 demo 建立 dev/staging、3 个虚构旗标及两态/定向测试矩阵，不连接真实数据。</li><li>发布英文固定范围说明，明确最小权限、客户生产确认、数据删除与时区边界。</li><li>在客户授权的测试项目完成一次小范围试单，依据验收记录校准工时和报价。</li></ul></div>
+      <div class="subsection artifacts"><h3>Artifacts</h3><ul class="artifact-list"><li><a href="https://docs.getunleash.io/concepts/environments">Unleash environments documentation</a></li><li><a href="https://docs.getunleash.io/concepts/change-requests">Unleash change requests documentation</a></li><li><a href="https://openfeature.dev/specification/sections/providers/">OpenFeature provider specification</a></li><li><a href="https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3970366/content.html">中国个人所得税法</a></li><li><a href="https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm">个人信息保护法</a></li><li><a href="https://www.upwork.com/hire/qa-engineers/cost/">Upwork QA rate reference</a></li></ul></div>
+    </article></div></main>
+    </div>
+    <footer class="site-footer">
+      <span>Generated 06/12/2026, 16:03</span>
+      <span>Source of truth: <code>runs/</code> · <code>runs-workbuddy/</code> · <code>runs-agents/</code></span>
+    </footer>
+  </body>
+</html>
