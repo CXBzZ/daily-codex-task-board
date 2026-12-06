@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2026-12-06 · Daily Codex Task Board</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Daily Codex Task Board</a>
+    </header>
+    <div class="app-shell">
+      <aside class="agent-sidebar">
+        <nav class="agent-tabs" aria-label="Agents"><a  href="../index.html"><strong>Codex</strong><span>Codex automation agent</span></a><a aria-current="page" href="../workbuddy.html"><strong>WorkBuddy</strong><span>WorkBuddy automation agent</span></a></nav>
+      </aside>
+      <main><section class="page-title">
+      <p class="eyebrow">WorkBuddy Day</p>
+      <h1>2026-12-06</h1>
+      <p class="lede">1 WorkBuddy automation result recorded.</p>
+    </section>
+    <div class="run-grid"><article class="run-card">
+      <div class="run-card-header">
+        <div>
+          <a class="task-link" href="../workbuddy-tasks/niche-opc-industry.html">每日小众赚钱行业：Peppol 电子发票接入与合规配置（e-Invoicing Onboarding）</a>
+          <p class="meta-line"><span>Date</span><a href="../workbuddy-days/2026-12-06.html">2026-12-06</a></p>
+        </div>
+        <span class="status success">Success</span>
+      </div>
+      <p class="summary">Peppol 电子发票接入与合规配置是一门把企业接到各国电子发票网络、做格式映射与年度法规跟踪的远程顾问生意：法国 2026-09、德国 2027/2028、欧盟 ViDA 2030 等强制节点创造确定需求，但传输通道费已压到每张几分钱，真正值钱的是适用性判断、实施验收与持续维护。交付以矩阵、配置和测试证据为主，一台电脑即可异步完成，适合 OPC 与数字游民；报告同时明确不自建接入点、不出税务法律意见的边界。</p>
+      <div class="details">1. 行业是什么，为什么小众
+
+一句话定义：Peppol 电子发票接入与合规配置服务，就是以独立顾问身份，帮中小企业、跨境卖家和软件商判断「哪个国家、哪一天、要收还是要开、走什么网络、用什么格式」，并完成接入点选型、企业 ID 注册、发票格式映射、沙箱测试、归档与年度法规跟踪；税务判断和最终签字始终留给客户自己的会计师。
+
+它小众，首先因为需求不是以「服务名」被搜索出来的。老板搜的是 &quot;client refuses my PDF invoice&quot;、&quot;KSeF 2026 deadline&quot;、&quot;facturation électronique 1 septembre 2026&quot;、&quot;Peppol ID not found&quot;、&quot;XRechnung rejected&quot;，而不是 &quot;Peppol consultant&quot;。触发点通常是客户被大买家要求发结构化发票、税局截止日逼近、或一封发票被拒导致回款卡住。
+
+其次，它夹在几个大行业之间：会计师懂税务但不一定做系统接入；ERP/记账软件卖工具和连接器但不替客户做跨国适配；接入点（Access Point）厂商卖传输通道，价格已压到每张几分钱；律所讲法规但不做配置。中间这层「把规则翻译成可执行配置并陪跑到上线」的活长期没有大众品牌。
+
+第三，门槛被黑话高估：Peppol BIS Billing 3.0、EN 16931、UBL 2.1、CII、Factur-X、XRechnung、AS4、SML/SMP、PINT、CIUS、five-corner（五角模型）看起来像必须由大厂实施团队来做。实际上大多数交付是「查官方文档、填一张适用性矩阵、选一个现成接入点、做一次测试发票、写清楚假设与边界」，真正稀缺的是细致、可追溯和对截止日的敏感，而不是自建基础设施。
+
+与既有选题的边界：本次不是「远程簿记」「SaaS 订阅审计」「隐私合规」「CRM 实施」或「企业邮箱迁移」；交付的是发票合规与接入链路，不是记账、软件采购优化、Cookie 同意或邮箱搬迁。
+
+2. 如何运作
+
+典型客户与触发点：
+- 比利时、法国、德国、波兰的中小企业与自雇顾问：法国税务局明确覆盖所有增值税纳税人，包括微型企业和自由职业者，甚至不开票的企业也必须能「接收」；
+- 在欧盟有实体或仓库、向欧洲 B2B 客户开票的非欧盟卖家：他们常误以为跨境交易要等到 2030 年才发现国内交易已被强制；
+- 会计事务所、银行和 SaaS/ERP 厂商：需要白标或嵌入式 Peppol，把接入能力打包给自己的客户；
+- 临时缺口：买家在系统中拒收 PDF、SMP 查不到接收方 ID、格式校验失败、并购后多个税号要合并管理。
+
+核心交付物（全部是文件、配置与测试证据）：
+- 一页适用性矩阵：按国家/实体列出「是否受管、接收生效日、开具生效日、网络与格式、是否需 e-reporting」；
+- 接入方案：选择认证接入点、注册 Peppol ID（如比利时 KBO 0208、德国 VAT 9930）、确定发送/接收角色；
+- 格式映射与预校验：ERP 输出字段 → UBL/CII/Factur-X/XRechnung/PINT 本地profile，用 Schematron 等规则提前拦截错误；
+- 沙箱与生产测试记录：测试发票、回执、拒单原因与修复记录；
+- 归档与 e-reporting 配置：10 年归档责任划分、发票状态回传、税局报送节点；
+- 年度合规日历与变更说明：每次法规调整更新一版客户矩阵。
+
+完整工作流：
+1) 获客：在 LinkedIn、当地商会、会计事务所合作、Reddit 的 r/BEFreelance 与 r/france 等社区做内容型触达，免费发「我受不受管」自检表；不承诺法律意见。
+2) 诊断（1–2 天）：收集税号、开票国家、月票量、ERP/记账软件、客户类型；输出矩阵与报价。
+3) 签约：写死范围（国家数、实体数、单据类型、测试轮次）、免责边界与数据来源；先卖 €199–399 的诊断，再卖实施。
+4) 实施：以合作伙伴/转介/白标方式使用现成认证接入点，不自建 AP；做字段映射、注册 ID、沙箱测试。
+5) 上线与验收：用真实客户 ID 完成一次双向收发，交付 runbook 与截图/回执证据。
+6) 收款与续费：项目 50% 预付、验收付尾款；年度法规跟踪按月/年收费，新增国家另计价。
+
+关键工具与平台：
+- 官方依据：欧盟 ViDA 页面、法国 impots.gouv.fr、比利时 einvoice.belgium.be、OpenPeppol 费用与架构文档；
+- 标准与校验：EN 16931 / Peppol BIS Billing 3.0、UBL/CII、各国 CIUS、Schematron 或服务商自带的验证器；
+- 接入点：Verteco 公开价「仅接收免费、完整收发 €2/月/公司 ID（含 1,000 张）」；Qvalia Connect €9/25 张、€39/100 张、€99/1,000 张；e-invoice.be 按额预付 €0.25/张起；Storecove API 按量订阅；
+- 协作与证据：表格/Notion 做矩阵，邮箱与共享盘留痕，截图+回执作为验收物。
+
+3. 盈利模式
+
+收入来源与公开价格锚点（这些是服务商报价或项目预算，不是个人收入）：
+- 诊断/合规矩阵：建议 €199–399/次（低价引流，1 天内交付）；
+- 单国接入实施：建议 €800–2,500/实体，包含选型、ID 注册、映射、测试与 runbook；
+- 多国/多实体：每新增一国 €300–800；ERP 映射与格式转换若需开发，可联合开发伙伴报价 €1,000–5,000，自己只负责规则与验收；
+- 年度法规跟踪：€99–299/月或 €900–2,500/年，随新增强制国家自然续费；
+- 合作伙伴收入：以转介/转售/白标挂靠认证接入点，赚服务费与差价，不必自己承担 OpenPeppol 会员与 PKI 运维。
+
+成本与利润空间（条件性估算）：OpenPeppol 官方 2025/26 费用显示，自建「接入点+SMP」的 S1 组织首年即需注册 €1,800 + 年费 €2,750 + 认证 €2,500，约 €8,050，还不含基础设施、人员与 ISO 27001；仅接入点也要 €1,050 + €1,850 + €1,500，约 €4,400。因此一人公司不应自建通道。走合作转售时，工具与接入成本可压到 €0–100/月；扣平台佣金（若走自由职业平台约 10–20%）与税费前，服务收入的 60–80% 可留存。假设 3 家年度跟踪客户 + 2 个实施项目，是常见的成熟组合；这不是承诺。
+
+复购与长期合同：法规日历天然复购——德国 2027 年对年营收 &gt; €800,000 企业强制开具、2028 年扩至全部；法国 2027-09-01 中小企业与微型企业强制开具；西班牙 2027/2028 分阶段；英国 2029-04；欧盟 ViDA 2030-07-01 跨境 B2B。客户每进入一个新国家就要重做一次映射与测试，年度合同比一次性项目更合理。
+
+4. 入门门槛
+
+技能：能读懂官方 FAQ 与标准摘要，具备基础 XML/结构化数据概念，会问对问题（税号、实体、客户类型、票量、软件），能写清楚的中英文/当地语言说明与假设。有会计、ERP、电子数据交换（EDI）背景者 2–4 周可上手；纯新手建议先完成 3 个国家的自检矩阵再接单。不需要律师或注册会计师牌照，但必须守住「不做税务/法律意见」的边界。
+
+工具：浏览器、表格/Notion、一个免费或低价接入点测试账号、可选沙箱 ERP、截图与文档归档；初期约 ¥0–2,000（域名/邮箱/小额接入预付）。
+
+资金：核心投入是学习时间，启动资金建议预留 ¥3,000 以内；切勿垫付客户税局罚款或接入点年费。
+
+时间：从零到第一单通常 3–8 周——1 周做自检表与矩阵，1–2 周测试真实发票流程，2–4 周触达 20–30 个目标客户并拿到首个付费诊断。
+
+5. 为什么适合 OPC / 数字游民
+
+- 异步交付：诊断、矩阵、映射规则、测试记录和年度日历都是文档与配置，客户分布在欧洲时区，反而希望「睡醒就看到进展」；只有上线测试需要约窗口。
+- 全球客户且需求确定：法国税务局说所有增值税纳税人都在范围内（含微型企业与自由职业者），比利时自 2026-01-01 起强制 B2B 结构化发票，ViDA 规定 2030-07-01 跨境 B2B 数字化报告——客户不是「想不想」，而是「什么时候」。
+- 边际成本低：一套适用性矩阵模板、一套拒单原因清单、一套测试脚本可复用到所有客户；多国知识越积累越值钱。
+- 时区友好、设备轻：一台笔记本 + 浏览器即可；研究、文档和规则编写可离线完成。
+- 可规模化但不靠雇人：诊断 → 单国实施 → 多国年度跟踪，客单价随国家数上升；用合作转售/白标借现成接入点，不承担 24/7 通道运维。
+- 信任资产可累积：上线成功案例、拒单率下降、按期合规是能公开讲的成果，比泛泛的「咨询」更容易转介绍。
+
+6. 潜在收益（谨慎，不承诺）
+
+公开参考数据：
+- Meticulous Research 经 GII 发布的欧洲电子发票市场：2025 年 27.9 亿美元，2026 年 32.8 亿美元，2036 年 139.2 亿美元，CAGR 15.6%；口径含软件、实施、归档与托管服务，另有机构给出 2026 年 23–26 亿美元，差异较大，不可混用或当成个人收入。
+- 欧盟委员会官方：ViDA 预计每年减少最多 110 亿欧元 VAT 欺诈，并在未来十年每年为欧盟企业降低超过 41 亿欧元行政与合规成本——说明需求由制度性节省驱动，而非短期风口。
+- 二级研究口径称 SMB onboarding 占 2025 年市场约 41.8%（约 13 亿美元）、2026–2034 CAGR 约 26.1%；该数据来自商业研究摘要，仅作方向性参考，不同来源分歧明显。
+- 真实项目：Freelancer 上阿曼 Fawtara 的 Peppol/e-invoicing 专家项目预算 $1,500–3,000，收到 94 份提案——证明有付费需求，也证明低端竞标激烈。
+- 通用费率参照：Skynova 研究 1,000 条 Upwork 发票类职位，平均 $30.18/小时；这不是 Peppol 专项费率，不能外推。
+
+条件性区间（仅为估算，不是承诺）：
+- 新手阶段（前 1–3 个月）：若每周投入 10–15 小时、拿到 1–2 个付费诊断，月流水约 €200–1,000；扣除工具与税费后净额更低。
+- 成熟阶段（6–12 个月后）：若有 3–5 家年度跟踪客户 + 每月 1–2 个实施项目，月流水约 €2,000–6,000；高度依赖本地语言能力、会计师合作渠道与交付口碑。
+- 以上均为参考数据，不等于个人收入；没有任何公开可靠样本能证明「入行即可达到某一数字」。
+
+7. 主要风险
+
+市场风险：传输通道价格战持续——接入点按张 0.04–0.10 欧元、月订阅 €2–30 的报价已出现，银行和记账软件正把 Peppol 内嵌为免费功能；Freelancer 上 $20–25 的低价竞标会压低客户心理价位。强制日期也常调整或延期（波兰罚则宽限、法国过渡安排），客户可能拖到最后一刻才付费。
+
+技术风险：各国 profile 与格式经常更新（Peppol BIS 3.0、XRechnung、Factur-X、KSeF FA(3)、PINT），OpenPeppol 要求服务商 2027-07-01 前取得 ISO/IEC 27001，2027 年还有 MLS 与 PKI 变更；SMP 记录错误、证书轮换或字段映射偏差会导致发票被拒，严重时影响买家进项税抵扣，客户会把责任推给顾问。
+
+合规风险：只能做规则解释与配置，不能出税务或法律意见，也不得代客户签字或承诺「保证合规/不会被罚」；发票数据含商业敏感信息与个人数据，跨境传输要遵守 GDPR 与客户所在国要求；法定 10 年归档责任必须写清归谁；中国主体还要确认自身经营范围、跨境收款与税务申报，不能把境外税务建议包装成自己的专业意见。
+
+现金流风险：企业客户常见 net-30/60；接入点与认证费用多为预付；法规变更带来的免费答疑会吞掉利润。对策：项目 50% 预付、固定国家数/实体数/单据类型、限定 1–2 轮修订、年度跟踪先收后服务、不垫付任何第三方费用。
+
+8. 不适合的人群
+
+- 想找「 passive income / 躺赚」的人：获客需要持续触达会计师、商会与中小企业，不是挂个页面就有单；
+- 不愿读官方文件、讨厌细节的人：一个字段填错就会导致拒单，耐心比口才重要；
+- 想把自己包装成税务师/律师并给出保证的人：这个方向的边界必须清楚，否则风险远大于收益；
+- 不能承诺固定交付窗口的人：上线测试需要配合客户的工作时间与截止日；
+- 只接受即时反馈、无法忍受 4–8 周首单周期的人；
+- 不愿意把能力模板化、只做一次性人情单的人，很难形成复购与口碑。
+
+9. 3 个可验证的入门步骤
+
+步骤 1（1 天）：做一张 3 国适用性矩阵。用欧盟 ViDA 页面 + 法国税务局 FAQ + 比利时官方 e-invoice FAQ，把「比利时 2026-01-01、法国 2026-09-01 接收/2027-09-01 微型与中小企业开具、德国 2027/2028」写成一张表，并附 5 条常见问题答案。验证方式：找 5 位欧洲自由职业者或中小企业主看这张表，若 4 人以上能回答「我什么时候必须收/开」，说明信息产品成立；若多数仍困惑，换表达方式再做一轮。
+
+步骤 2（2 天）：亲手跑通一张测试发票。注册 Verteco 免费接收或 Qvalia €9/月档，选一个公开 Peppol ID 发一张 UBL 测试发票，记录校验错误、回执与修复过程，写成一份《单国接入诊断样例》。验证方式：能在 30 分钟内向陌生人讲清「为什么 PDF 邮件不合规、ID 怎么查、发票怎么被拒」，并留下截图证据。
+
+步骤 3（3 天）：拿第一个付费诊断。列 20 个目标（本地会计事务所、服务欧洲客户的小微企业、做 ERP 集成的工作室），发同一份一页自检表，报价 €199–399 的固定诊断（限 1 国 1 实体、2 天交付）。验证方式：只要有 1 家愿意付费并接受「不做税务意见、只做规则与配置」的边界，就值得继续；若 20 家全部拒绝，先改客户群或话术，不要直接投钱自建接入点。
+
+10. 核验来源
+
+- 欧盟委员会 VAT in the Digital Age (ViDA)：2025-03-11 通过、2025-04-14 生效，2030-07-01 跨境 B2B 数字报告，2035-01-01 国内系统对齐；官方估算每年减少最多 110 亿欧元欺诈、十年每年降低逾 41 亿欧元行政成本。https://taxation-customs.ec.europa.eu/taxation-1/value-added-tax-vat/vat-digital-age_pl
+- 法国税务局 impots.gouv.fr：适用所有增值税纳税人（含微型企业与自由职业者），2026-09-01 全员须能接收、大中企业须开具，2027-09-01 小微企业须开具；普通 PDF 邮件不再合规。https://impots.gouv.fr/node/27761
+- 比利时官方 e-invoice FAQ：2026-01-01 起几乎所有比利时增值税企业间 B2B 交易强制结构化电子发票，2030 年扩展至成员国之间。https://einvoice.belgium.be/en/taxonomy/term/35
+- OpenPeppol 官方费用页：2025/26 会员与认证费（接入点+SMP 的 S1 首年约 €8,050；仅接入点约 €4,400），用于说明「一人公司不要自建接入点」。https://peppol.org/join/fees/
+- GII / Meticulous Research 欧洲电子发票市场：2025 年 27.9 亿美元、2026 年 32.8 亿美元、2036 年 139.2 亿美元、CAGR 15.6%（含软件、实施、归档与托管服务）。https://www.giiresearch.com/report/meti2196267-europe-e-invoicing-market-by-offering-software.html
+- e-invoice.be 欧洲强制令矩阵：2026 年 30 国中 7 国已强制 B2B、10 国已公布日期，逐国列出网络、格式与罚则，并标注更新日期 2026-11-17。https://e-invoice.be/e-invoicing-mandate-matrix
+- Verteco 公开定价：仅接收免费（含 1,000 张共享额度）、完整收发 €2/月/公司 ID，含 REST API、EN 16931 校验与可选归档，说明通道层的价格锚点。https://www.verteco.digital/peppol/pricing
+- Freelancer 真实项目页：阿曼 Fawtara 的 Peppol/e-invoicing 专家项目，预算 $1,500–3,000、94 份提案，要求接入点、AS4、SMP、UBL/EN 16931 与 PINT 经验，可验证需求与竞争强度。https://www.freelancer.com.au/projects/tax-compliance/peppol-invoicing-specialist-for-fawtara
+
+核验说明：以上 8 条链接均已实际打开确认正文；比利时财政部新闻页与部分平台页面对自动化访问有验证码/反爬限制，因此正文引用改用其官方 e-invoice FAQ 的可访问页面。市场规模不同机构口径差异显著，报告已标注不可混用。</div>
+      <div class="run-meta">
+        <p class="meta-line"><span>Started</span>06/12/2026, 09:01</p><p class="meta-line"><span>Finished</span>06/12/2026, 09:05</p><p class="meta-line"><span>Duration</span>4m 7s</p><p class="meta-line"><span>Source</span>workbuddy-daily-niche-research</p><p class="meta-line"><span>File</span><code>runs-workbuddy/2026-12-06/niche-opc-industry.json</code></p>
+      </div>
+      <div class="labels"><span>daily</span><span>niche-industry</span><span>opc</span><span>digital-nomad</span><span>e-invoicing</span><span>peppol</span><span>eu-vat</span><span>compliance-ops</span></div>
+      <div class="subsection next-steps"><h3>Next steps</h3><ul><li>1 天：用欧盟 ViDA、法国税务局与比利时官方 FAQ 做 3 国适用性矩阵，找 5 位欧洲小微客户验证能否看懂「何时必须收/开」。</li><li>2 天：注册 Verteco 免费接收或 Qvalia €9/月档，跑通一张 UBL 测试发票并记录拒单与修复过程，形成《单国接入诊断样例》。</li><li>3 天：触达 20 个会计事务所/欧洲 B2B 小微企业/ERP 工作室，报价 €199–399 固定诊断；拿到 1 个付费单即继续，否则换客户群而非自建接入点。</li></ul></div>
+      <div class="subsection artifacts"><h3>Artifacts</h3><ul class="artifact-list"><li><a href="https://taxation-customs.ec.europa.eu/taxation-1/value-added-tax-vat/vat-digital-age_pl">欧盟委员会 ViDA 官方页面（2030-07-01 跨境 B2B 数字报告与官方估算）</a></li><li><a href="https://impots.gouv.fr/node/27761">法国税务局电子发票 FAQ（2026/2027 分阶段义务与 PDF 不合规）</a></li><li><a href="https://einvoice.belgium.be/en/taxonomy/term/35">比利时官方 e-invoice FAQ（2026-01-01 B2B 强制与 2030 跨境）</a></li><li><a href="https://peppol.org/join/fees/">OpenPeppol 官方费用页（2025/26 会员与认证费）</a></li><li><a href="https://www.giiresearch.com/report/meti2196267-europe-e-invoicing-market-by-offering-software.html">GII / Meticulous Research 欧洲电子发票市场预测（2026-2036）</a></li><li><a href="https://e-invoice.be/e-invoicing-mandate-matrix">e-invoice.be 欧洲 30 国电子发票强制令矩阵（更新至 2026-11）</a></li><li><a href="https://www.verteco.digital/peppol/pricing">Verteco Peppol 公开定价（免费接收 / €2 每月完整收发）</a></li><li><a href="https://www.freelancer.com.au/projects/tax-compliance/peppol-invoicing-specialist-for-fawtara">Freelancer 真实 Peppol 专家项目（$1,500–3,000，94 份提案）</a></li></ul></div>
+    </article></div></main>
+    </div>
+    <footer class="site-footer">
+      <span>Generated 06/12/2026, 09:05</span>
+      <span>Source of truth: <code>runs/</code> · <code>runs-workbuddy/</code> · <code>runs-agents/</code></span>
+    </footer>
+  </body>
+</html>
