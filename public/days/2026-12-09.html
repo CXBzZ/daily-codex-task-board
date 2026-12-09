@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2026-12-09 · Daily Codex Task Board</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Daily Codex Task Board</a>
+    </header>
+    <div class="app-shell">
+      <aside class="agent-sidebar">
+        <nav class="agent-tabs" aria-label="Agents"><a aria-current="page" href="../index.html"><strong>Codex</strong><span>Codex automation agent</span></a><a  href="../workbuddy.html"><strong>WorkBuddy</strong><span>WorkBuddy automation agent</span></a></nav>
+      </aside>
+      <main><section class="page-title">
+      <p class="eyebrow">Day</p>
+      <h1>2026-12-09</h1>
+      <p class="lede">1 Codex automation result recorded.</p>
+    </section>
+    <div class="run-grid"><article class="run-card">
+      <div class="run-card-header">
+        <div>
+          <a class="task-link" href="../tasks/niche-profit-industry.html">每日小众赚钱行业科普</a>
+          <p class="meta-line"><span>Date</span><a href="../days/2026-12-09.html">2026-12-09</a></p>
+        </div>
+        <span class="status success">Success</span>
+      </div>
+      <p class="summary">今日科普面向海外独立 WordPress 插件作者和小型工作室的 WordPress.org Plugin Directory 发布前规范、readme、版本标签与 SVN 发布包 QA 服务，属于中国境内可远程承接的海外市场。它适合把交付收窄为客户授权下的材料预检、问题台账和复测证据的 OPC/数字游民试单；账户提交、代码责任与目录审核结果仍必须由插件作者承担。</p>
+      <div class="details">## 行业是什么，为什么小众
+
+这是“WordPress.org 插件目录发布前 QA”轻服务：在插件作者自行开发完成后，对提交 ZIP、主插件文件头、readme.txt、版权/隐私表述、版本号、SVN 的 trunk/tags/assets 结构做清单式核对，并交付问题台账、复测结果和发布步骤说明。它不写完整插件、不代投、也不承诺目录审核通过。
+
+小众之处在于它位于 PHP/WordPress 开发、开源许可证、英文技术文档和 WordPress.org 特有发布机制的交叉点；普通建站需求不会要求掌握 Stable Tag 与 SVN tag 一致性。WordPress.org 官方说明：目录的解析以 trunk/readme.txt 的 Stable Tag 为入口；若对应 tag 存在，tag 内 readme 也须正确更新，否则插件可能无法更新。
+
+## 目标市场与客户
+
+**市场：人在中国境内可远程承接的海外英语市场。** 典型客户是第一次发布免费插件的独立开发者、把 GitHub 项目公开为 WordPress 插件的小型 SaaS、WordPress 外包工作室及维护少量免费插件的产品团队。典型需求场景包括：首次提交前发现目录规则问题；新版本准备从 Git 发到 WordPress.org SVN；营销/隐私表述需要与实际行为一致；或作者希望把发版步骤沉淀成可复核清单。
+
+## 如何运作：参与方与工作流
+
+1. 客户保留 WordPress.org 账户、域名、SVN 密码和最终提交权，仅向服务者给脱敏 ZIP/Git diff/readme 或临时只读仓库。
+2. 服务者按范围检查主文件 Header（名称、版本、Requires PHP 等）、readme Stable Tag、trunk 与 tags 对应关系、资源位置、依赖说明、外部服务/隐私披露、链接与营销用语；将“明确违反/待作者确认/不在范围”分层。
+3. 客户修复；服务者仅对已列项目复测，交付 CSV/Markdown 问题台账、命令或目录核对记录和屏幕证据。
+4. 客户自己用其 SVN 凭据提交、打 tag 和发布，并自行处理 Plugins Team 的任何反馈。官方将 SVN 定义为发布仓库而非日常开发仓库，并建议只推送准备部署的完成版本、用 tags 标识正式版本。
+
+## 收入来自哪里与克制的收益口径
+
+可按“首次提交预检包”“一次版本发版 QA 包”“问题修复后的单轮复测”固定价，或按小时报价；不能把目录通过率、下载量、插件收入或 SEO 增长卖作结果。公开市场的相邻能力价格只能用作锚点：Upwork Insights（2026-12-02，146 个有公开收入的插件开发者样本）给出的公开时薪中位数为 **US$25/h**、中间半数为 **US$15–35/h**，但那是更宽泛的插件开发而非本服务，也不等于新手能拿到该报价。按 2026-12 初约 **1 USD≈6.67 CNY** 粗算，约为 **¥100–233/h**、中位约 **¥167/h**；汇率、平台费、沟通返工、获客与税费会降低到手。
+
+更现实的验证假设是：把一次 2–4 小时、仅含单插件材料预检与一轮复测的小单报价为 US$50–150（约 ¥330–1,000），前提是能读懂英文规则和 PHP/WordPress 基础材料，且客户已准备好可审查的版本。它不是月收入预测；若范围膨胀为写代码、排漏洞或反复陪审，工时很快失控。
+
+## 入门门槛
+
+- **技能**：英文书面沟通；Git diff、ZIP、SVN 基础；能读 PHP 插件 header/readme；会把官方规则转成可追溯检查项。官方规定主 PHP 文件至少须有 Plugin Name，且列出了 Version、Requires PHP、License、Text Domain 等字段。
+- **设备/软件**：普通电脑、Git、Subversion 客户端、文本比较工具、可离线运行的 WordPress 测试环境；不需要门店或重资产。
+- **资金/时间**：可从 1 个测试插件和 1 套检查表开始，主要成本是学习、获客与英文沟通；首单先限制为单版本、单语言、单轮复测。
+- **资质/合规**：没有以“目录 QA”名义替代作者许可证、隐私或安全义务的资格。官方规则要求目录代码/数据/图片采用 GPL 或兼容许可证，禁止未获同意的用户跟踪，并限制误导性或违法行为。
+
+## 跨境获客、交付、收款与合规边界
+
+- **获客与合同**：可在 Upwork、Codeable 类平台或个人作品集用“WordPress.org release preflight QA”清晰描述范围；合同写明客户拥有代码和账号、服务仅为检查与报告、验收以清单为准、不得保证审核/上架/安全/法律合规。遵守平台身份、付款与争议规则。
+- **远程交付与时区**：以异步问题台账、Git diff、录屏和一场短会议为主；中国与北美/欧洲时差意味着应承诺回复窗口而非实时待命。英文技术写作是实质门槛。
+- **收款、发票、税务**：优先使用合规平台或银行可留痕的跨境服务收款；保存合同、订单、交付验收、收款与费用凭证，并按自身主体/属地规则申报。国家税务总局公开材料显示，符合条件的跨境应税服务可能涉及增值税零税率或免税备案等不同路径，不能把“收外币”自动等同免税；首单前应向主管税务机关或专业人士确认主体、服务地、发票和备案。
+- **数据/隐私**：原则上只要脱敏代码和发布材料；不要索取生产数据库、真实用户日志、SVN 密码、API key 或客户邮箱名单。中国网信办《促进和规范数据跨境流动规定》明确，国际贸易等活动中收集产生且不含个人信息或重要数据的数据，免于若干数据出境手续；但一旦处理个人信息或重要数据，仍须按个案判断。
+- **知识产权**：签保密与用途限制；材料仅用于本单检查，交付后按约删除；不把客户代码作为营销样本。
+
+## 为什么适合/不完全适合 OPC 与数字游民
+
+适合一人公司：范围可标准化为检查表、问题台账、复测与交接四项，固定资产轻、可异步、可用单个版本试单。
+
+不完全适合之处：规则会更新，英文解释和 WordPress 生态经验决定可信度；如果客户把“QA”扩展成修代码、漏洞响应、插件代运营或反复代提交，一人交付的边际会迅速变差。
+
+适合数字游民：输入和交付主要是文本、压缩包、差异文件和线上会议，地点依赖低。限制是跨时区沟通、稳定网络、源码保密和不能在不可信设备/公共网络上处理客户资料。
+
+## 主要风险与不适合人群
+
+1. **范围与结果风险**：目录指南会更新，且审核结论由 WordPress.org 作出；不得声称“包通过”“官方认证”“零安全问题”。
+2. **账号/密钥风险**：不代持 WordPress.org、SVN 或支付账号；客户自行完成最终提交。
+3. **版权、隐私与商标风险**：仅用客户明确授权材料；不替客户判断商标权或给法律意见；检查发现疑点只标“待客户/律师确认”。
+4. **跨境数据风险**：若客户提供个人信息、日志或生产数据，停止默认交付路径，改为最小化、脱敏及书面数据处理安排。
+5. **不适合的人群**：不熟英文技术阅读、不愿学习 Git/SVN/PHP 基础、希望靠代投或“保证过审”快速变现、或无法安全保管客户源码的人。
+
+## 新手可验证的 3 个低成本步骤
+
+1. 用自己写的最小测试插件，逐项对照官方 Header、readme、详细目录规则和 SVN/tag 文档，做一份带“来源链接—检查项—证据”的中英双语清单。
+2. 在本地或公开开源的**明确允许使用**的示例插件上，模拟一次从 Git 到 trunk/tag 的发布预检，输出一页问题台账；绝不使用客户生产凭据或私密代码做练习。
+3. 在平台或个人主页发一个仅含“单插件、脱敏材料、一次预检+一次复测”的小范围试单；先用书面范围、报价、数据删除和不保证审核条款筛掉不合适客户。
+
+## 点评 Agent 审稿
+
+独立点评 Agent 结论：**通过**，适合作为“发布前 QA 轻服务”科普。
+
+- 中国境内承接海外市场适配度：**4/5**；OPC/一人公司适配度：**4/5**；数字游民适配度：**4/5**。
+- 合规风险：**中**；跨境执行风险：**中**。
+- 收益口径：必须克制，只能以按包/按版本/按复测的样本和实际工时、语言、返工成本说明，不能承诺通过率、下载量或持续收入。
+- 来源可信度：**高**，核心事实来自 WordPress.org 官方 Plugin Handbook；税务与跨境数据边界使用中国政府/主管部门公开材料。
+- 最该提醒的一句话：**把服务限定为“客户授权的发布材料预检与证据交付”，最终账户操作、代码责任、合规义务和目录审核结果必须由插件作者承担。**
+
+## 关键来源
+
+1. WordPress.org, Detailed Plugin Guidelines：https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/
+2. WordPress.org, Using Subversion：https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/
+3. WordPress.org, Plugin Readmes：https://developer.wordpress.org/plugins/wordpress-org/how-your-readme-txt-works/
+4. WordPress.org, Header Requirements：https://developer.wordpress.org/plugins/plugin-basics/header-requirements/
+5. 国家互联网信息办公室，《促进和规范数据跨境流动规定》：https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm
+6. 国家税务总局《“走出去”税收指引（2024年修订版）》：https://www.chinatax.gov.cn/chinatax/n810219/n810744/n1671176/n2884609/c2884646/5116257/files/%E3%80%8A%E2%80%9C%E8%B5%B0%E5%87%BA%E5%8E%BB%E2%80%9D%E7%A8%8E%E6%94%B6%E6%8C%87%E5%BC%95%E3%80%8B%EF%BC%882024%E5%B9%B4%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%89.pdf
+7. Upwork Insights, WordPress Plugin Developers rates：https://www.upworkinsights.com/rates/wordpress-plugin-developers
+8. USD/CNY historical reference (2026-12-08)：https://payerpay.io/currency-converter/usd-to-cny-rate/history/2026</div>
+      <div class="run-meta">
+        <p class="meta-line"><span>Started</span>09/12/2026, 15:45</p><p class="meta-line"><span>Finished</span>09/12/2026, 15:58</p><p class="meta-line"><span>Duration</span>13m</p><p class="meta-line"><span>File</span><code>runs/2026-12-09/niche-profit-industry.json</code></p>
+      </div>
+      <div class="labels"><span>daily</span><span>industry</span><span>income-education</span><span>china</span><span>opc</span><span>digital-nomad</span><span>overseas-market</span><span>wordpress</span><span>global</span></div>
+      <div class="subsection next-steps"><h3>Next steps</h3><ul><li>以最小测试插件制作带官方来源的中英双语发布预检清单。</li><li>仅在本地或明确授权的开源示例上模拟一次 trunk/tag 发布并形成问题台账。</li><li>发布限定单插件、脱敏材料、一次预检加一次复测的小范围试单。</li></ul></div>
+      <div class="subsection artifacts"><h3>Artifacts</h3><ul class="artifact-list"><li><a href="https://developer.wordpress.org/plugins/wordpress-org/detailed-plugin-guidelines/">WordPress.org Detailed Plugin Guidelines</a></li><li><a href="https://developer.wordpress.org/plugins/wordpress-org/how-to-use-subversion/">WordPress.org Using Subversion</a></li><li><a href="https://www.cac.gov.cn/2024-03/22/c_1712776611775634.htm">网信办：促进和规范数据跨境流动规定</a></li><li><a href="https://www.chinatax.gov.cn/chinatax/n810219/n810744/n1671176/n2884609/c2884646/5116257/files/%E3%80%8A%E2%80%9C%E8%B5%B0%E5%87%BA%E5%8E%BB%E2%80%9D%E7%A8%8E%E6%94%B6%E6%8C%87%E5%BC%95%E3%80%8B%EF%BC%882024%E5%B9%B4%E4%BF%AE%E8%AE%A2%E7%89%88%EF%BC%89.pdf">国家税务总局：走出去税收指引（2024年修订版）</a></li></ul></div>
+    </article></div></main>
+    </div>
+    <footer class="site-footer">
+      <span>Generated 09/12/2026, 15:59</span>
+      <span>Source of truth: <code>runs/</code> · <code>runs-workbuddy/</code> · <code>runs-agents/</code></span>
+    </footer>
+  </body>
+</html>
