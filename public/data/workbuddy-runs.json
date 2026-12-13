@@ -1,7 +1,72 @@
 {
-  "generatedAt": "2026-12-06T01:05:30.751Z",
+  "generatedAt": "2026-12-13T03:37:32.747Z",
   "timeZone": "Asia/Shanghai",
   "runs": [
+    {
+      "date": "2026-12-13",
+      "taskId": "niche-opc-industry",
+      "agentId": "",
+      "agentName": "",
+      "agentRole": "",
+      "taskName": "每日小众赚钱行业：安全问卷与 DDQ 应答服务（Security Questionnaire / DDQ Response Service）",
+      "status": "success",
+      "summary": "安全问卷与 DDQ 应答服务是替没有专职安全团队的 SaaS 公司回答买方 200–300 题的安全问卷，把每条答案绑定到真实控制与证据，并维护可复用的答案库和信任中心；它在 GRC 平台、vCISO 与 CPA 审计之间是一片被低估的夹缝市场，83%–89% 企业买家要求安全认证让需求由成交直接触发。全部工作是异步文档与证据核对，用客户已有平台、不需自购工具或审计执照，边际成本随答案库复用递减，天然适合 OPC 与数字游民远程接单。",
+      "details": "1. 行业是什么，为什么小众\n\n一句话定义：安全问卷与 DDQ 应答服务，就是以独立顾问身份，替没有专职安全团队的 SaaS 公司回答买方发来的安全问卷与尽职调查问卷（SIG、CAIQ、HECVAT、NIST-based、ITGC 及各行定制表格），把每一条答案绑定到客户真实存在的控制措施与证据，并维护一份可复用的「答案库」与信任中心（trust center）；你不出具 SOC 2 报告，也不替客户做安全承诺，只保证答案可追溯、前后一致、经客户批准。\n\n它小众，首先因为需求不以「服务名」被搜索。创始人搜的是 “customer security questionnaire 200 questions”、“OneTrust questionnaire due Friday”、“SIG questionnaire help”、“security review blocking deal”，而不是 “security questionnaire service”。触发点永远在销售流程末端：采购在合同签署前 5 个工作日甩来一份 200–300 题的表格，落在 CTO 或工程师桌上，吃掉两天工时，还每次答得不一样。\n\n其次，它夹在几个大行业之间：GRC 自动化平台（Vanta、Drata、Secureframe）卖的是收集证据和起草答案的工具，不替客户逐题负责；vCISO 与安全咨询公司按 $150–300/小时起价，主要服务大客户；B2B 标书代写懂商务不懂安全控制；CPA 事务所因独立性规则不能为自己审计的客户做就绪工作，只能把活转出去。中间这层「把控制翻译成买方语言并按时交卷」的活长期没有大众品牌。\n\n第三，门槛被黑话高估：SIG、CAIQ、CCM、HECVAT、ITGC、TSC、补偿性控制、子处理方清单看起来必须有安全团队才能碰。实际上大多数工作是文档整理、事实核对与措辞一致——真正稀缺的是细致、可追溯、不夸大，而不是渗透测试技能。\n\n与既有选题的边界：本次不是「B2B 投标书/RFP 应答代写」（那是商务标书，不绑定控制与证据），不是「隐私合规搭建」（Cookie/GDPR 落地），不是「AI 治理文档 / EU AI Act 就绪」，不是「SBOM 开源供应链合规」，也不是 SOC 2 审计本身（报告只有持牌 CPA 事务所能签发）。你只做审计前的应答与信任材料运营。\n\n2. 如何运作\n\n典型客户与触发点：\n- 正在打企业单的 A/B 轮 SaaS：10–100 人，没有专职安全负责人，买方采购发来 200 题问卷 + 5 个工作日截止；\n- 已有 SOC 2 Type 2 或 ISO 27001，但没人把报告里的控制翻译成 OneTrust、Risk Ledger、Whistic 等门户里的问题；\n- 季度末大单卡在安全审查，CEO 发现 CTO 25% 的时间花在填问卷（Securilix 客户 Curvo.ai 的原话）；\n- 前后两次答复不一致被买方质疑，或信任中心空白、子处理方清单过期。\n\n核心交付物（全部是文档、库与配置）：\n- 批准答案库：每题一段标准答案，附带来源控制编号与证据位置，改一次全客户复用；\n- 标准提交包：策略清单、SOC 2 / ISO 27001 报告（NDA 门控）、渗透测试摘要、证据索引、子处理方清单；\n- 已填问卷：SIG / CAIQ / HECVAT / NIST / ITGC / 银行或政府定制格式，Word/Excel 或买方门户内提交；\n- GAP 报告：哪些问题当前没有控制支撑，标出补偿性控制、路线图承诺或替代实现，不把计划写成现状；\n- 信任中心配置与维护：公开承诺与合规状态，报告与策略放在 NDA 请求之后；\n- 买方安全电话会支持：顾问直接上会回答追问，5 分钟的口头澄清常比一轮书面往返更有效。\n\n完整工作流：\n1) 获客：与 CPA 审计所、vCISO、GRC 平台实施顾问建立转介（独立性规则让审计所必须把就绪/应答类客户转出去）；在 LinkedIn、创业社区做「问卷答不动」的内容触达；不承诺过审。\n2) 建库（Assess + Build，1–2 周）：收客户现有策略、旧问卷、架构图、审计报告；逐题建立「答案 → 控制 → 证据」三列映射；标出无证据的题并让客户确认口径。\n3) 应答（Operate）：收到新问卷 → 自动匹配已知题 → 新题找控制负责人 → 起草 → 客户逐条批准 → 按原格式交回；标准问卷建库后 2–3 个工作日交回，急单可 24 小时出 80–90% 草稿。\n4) 维护：审计完成后、控制变更后、新增子处理方后刷新答案库与信任中心；每月出一次简报。\n5) 收款：建库费一次性预付，托管应答按月预付；项目限定问卷份数与 1 轮复核，超出另计。\n\n关键工具与平台：\n- 买方门户：OneTrust、Risk Ledger、Whistic 及银行/政府自研 portal；\n- 框架模板：Shared Assessments SIG、CSA CAIQ / CCM v4.1、HECVAT、NIST 类评估；\n- 客户侧 GRC：Vanta、Drata、Secureframe（用客户账号，不自己买）；\n- 自有轻工具：Notion / Airtable / Google Sheets 做答案库，加密盘做证据仓，NDA + 最小权限 + MFA；\n- AI 只用于起草，每题人工对照证据核验——答案一旦提交可能成为合同陈述，不能靠幻觉。\n\n3. 盈利模式\n\n收入来源与定价：\n- 单份问卷按件：$500–2,000，视题量（50–300+ 题）、紧急度与是否需要上会；\n- 建库 + 信任中心搭建：一次性 $2,000–6,000，是最值钱也最可复用的资产；\n- 托管应答月费：Securilix 公开起价 £1,500/月，面向每月至少 1 份问卷、客户年价值 >£10,000 的公司；年合同常见；\n- 按小时：成熟独立顾问 $150–300/h（AuditWolf 与 Getsoc2 口径）；Upwork 上标注 SOC 2 技能的前 50 名自由职业者典型 $47/h，前 10 名 $18–125/h；\n- 附加：GAP 报告、买方安全电话会、供应商评估、销售用安全一页纸，可打包进月费或单卖。\n\n利润空间：\n主要成本是自己的工时 + 少量软件/存储订阅 + 平台抽成（Upwork 0–15%）+ 税（美国自雇税 15.3% 另加所得税，需预留约 30%）。因为不需要自购 GRC 平台（操作客户账号）、不需要审计资质、不需要团队，毛利率可以很高；但瓶颈是「逐题核对」的时间，题库复用率决定利润。注意不要把报价和 CPA 审计费（Type 1 约 $7,500–15,000、Type 2 约 $12,000–30,000，专项事务所可到 $15k–50k）混在一起——那是另一张发票、另一家持牌机构。\n\n复购与长期合同：\n天然强复购——每一笔企业单都会来一份问卷。Vanta Growth 档包含每年 144 份问卷自动化、Scale 档 288 份，侧面印证频次；Securilix 明确表示「已有 SOC 2/ISO 27001 的公司同样需要，认证不减少问卷量」。答案库随客户成长越用越值钱，年度审计后刷新、第二年支持几乎是必然续费项。\n\n4. 入门门槛\n\n技能：\n- 能把 SIG/CAIQ 的题映射到 SOC 2 Trust Services Criteria 与 ISO 27001 控制，知道 Security 是必选项、Availability/Confidentiality/Privacy 等按客户要求选；\n- 会写「答案 → 控制 → 证据」映射，能识别补偿性控制与子处理方依赖；\n- 保密与措辞纪律：不夸大、不把路线图写成现状、不替客户签字；\n- 不需要 CPA 执照，也不需要 CISSP（有更好）；学习曲线约 2–4 周：AICPA SOC 2 官方指南 → CSA CAIQ 免费模板 → 一份 SIG 样例 → 拆 2–3 份真实旧问卷。\n\n工具：\n- 起步只需 Google Drive / Sheets 或 Notion / Airtable + 加密通信 + NDA 模板；\n- 可选：$100–300 的政策模板包加速起草；AI 订阅用于初稿（必须人工复核）；\n- 不要自己买 Vanta/Drata（$7,000–50,000/年），用客户已有账号；\n- 启动资金约 ¥0–3,000。\n\n资金：¥0–3,000（模板、加密存储、NDA/合同模板、少量 AI 工具）。\n\n时间：从零到第一单通常 2–6 周——1 周做样例答案库，2–3 周做 20–30 次定向触达，再免费或低价试答一份问卷换案例与证言。\n\n5. 为什么适合 OPC / 数字游民\n\n- 100% 异步文档工作：输入是 PDF/Excel/门户表格，输出是填好的问卷与答案库，会议可用 Zoom；问卷截止按买方工作日算，跨时区反而能「睡前交、对方上班看到」。\n- 地点自由且无本地执照门槛：只要不签发 SOC 2 意见（那是持牌 CPA 的事），全球 SaaS 客户都能接；美国、欧洲、加拿大客户为主，按美元/英镑计价。\n- 边际成本递减：答案库是复利资产——「第 40 份问卷不再像第 1 份那样从空白开始」是这类服务的核心卖点；一次建库，多年复用。\n- 可产品化：答案库模板、信任中心配置包、GAP 报告模板都能标准化出售，从「卖时间」走向「卖资产」。\n- 有结构性转介流量：独立性规则使 CPA 事务所不能为自己审计的客户做就绪与应答，必须外转；与 1–2 家事务所建立 formal 转介关系就有稳定线索。\n- 轻资产：无库存、无门店、无设备，一台笔记本即可；符合 OPC 与数字游民对低固定成本的要求。\n\n6. 潜在收益（谨慎，不承诺）\n\n以下均为公开的平台/公司口径参考数据，不等于个人收入，也不能外推到新手：\n\n新手阶段：\n- 单份问卷 $500–2,000、月托管 $1,000–2,000 是常见起步报价区间（由 $150–300/h 顾问费与 10–20 小时/份的工作量推算）；\n- 扣平台抽成、工具订阅与约 30% 税务预留后，实际到手显著低于报价；前 3–6 个月大概率边学边做、单价偏低。\n\n成熟阶段：\n- Upwork 上标注 SOC 2 技能的自由职业者约 204 人，前 50 名典型费率 $47/h，前 10 名月收入 $3.1k–19k（注意：这是他们在 Upwork 的全部收入，含 vCISO/DevSecOps 等高价工作，不是纯问卷收入）；\n- Securilix 月费起 £1,500；经验独立顾问 $150–300/h，完整就绪项目 $15k–40k（含问卷子模块，不全是应答收入）；\n- 背景市场：SOC 2 合规自动化市场 $8.5 亿（2025）→ $13 亿（2026）→ $27 亿（2028，Bright Defense 转引）；Vanta 2026 年 11 月 ARR 约 $4 亿、客户超 2 万（Sacra）；83%–89% 企业买家要求 SaaS 供应商具备 SOC 2 等安全认证（Vanta 2025 State of Trust 转引）。\n\n结论：这是「有真实付费需求、天花板不低」的方向，但个人收入取决于获客能力、题库复用率与投入工时，公开数据只能作为条件性参考。\n\n7. 主要风险\n\n市场风险：\n- GRC 平台自带 AI 问卷自动化正在压低纯「填表」价格——Vanta Growth 档含 144 份/年、Scale 档 288 份/年；Drata 以 $2.5 亿收购 SafeBase 整合问卷自动化，工具端越做越强；\n- Upwork 上 $18/h 的离岸劳动力与「模板包 $100–300 自己填」的低端替代；\n- SOC 2 正在变成 table stakes，买方转而追加定制问卷与技术审计，题目会越来越难、不是越来越少。\n\n技术/平台风险：\n- SIG、CAIQ、HECVAT 与银行/政府自制框架版本变化快；客户换 GRC 平台会让库部分失效；\n- AI 起草的答案可能构成合同陈述并带来法律责任（Securilix 明确警告 ChatGPT 类幻觉风险）；\n- AICPA 已于 2026-11-16 发布 2027 SOC 2 Trust Services Criteria 修订草案，口径持续变动，需跟踪。\n\n合规风险：\n- 绝不能自称 “SOC 2 auditor/审计师” 或签署任何 SOC 2 意见——只有持牌 CPA 事务所在 AICPA 标准下可签发，地方 CPA 协会会受理竞争对手投诉；\n- SOC 2 报告限指定方使用，必须 NDA 门控，不能公开传播；\n- 接触客户安全策略、架构图、旧问卷须 NDA + 最小权限 + 加密；跨境传输与数据驻留按客户合规要求处理；\n- 不替客户做安全承诺，答案须逐条由客户批准。\n\n现金流风险：\n- 企业客户 net-30/60 常见，但问卷本身是 5 天急件——你先投入、后收款；\n- 急单承诺 24 小时会打乱排期，须按「 Rush 加价 20–30%」计价；\n- 建议建库费与月费 100% 预付、限定问卷份数与 1 轮复核、不垫付第三方费用。\n\n8. 不适合的人群\n\n- 不愿逐题核对证据、想靠模板套答案的人——一处夸大就可能变成合同违约；\n- 完全无安全/合规背景、又不愿花 2–4 周学 TSC / SIG / CAIQ 的人；\n- 想「做 SOC 2 审计」但没有 CPA 执照的人——这是明确的法律边界，不是灰色地带；\n- 把客户安全文档随手丢进公共 AI 工具、缺乏保密纪律的人；\n- 只能做本地线下、无法异步远程协作的人；\n- 期待被动收入、不愿持续维护答案库与信任中心的人。\n\n9. 三个可验证的入门步骤\n\n1) 1–2 天：用 AICPA SOC 2 官方页面、CSA CAIQ 公开模板与一份 SIG 样例，做一张「10 道高频题 → 对应控制 → 需要的证据」映射表；同时找 3 位 SaaS 创始人问清他们上季度收到几份问卷、卡在哪一题、谁在填。若 3 家里至少 2 家都说「有人烦透了」，继续。\n2) 2–3 天：给一家真实客户做 1 份 20–30 题问卷的试答（可低价或换公开证言），交付「已填问卷 + 答案库样例 + GAP 清单」，精确记录耗时与可复用题比例；若超过 60% 的题能复用且客户愿意签字确认，说明资产化成立，继续。\n3) 3 天：做一页服务页，明确写 “readiness & questionnaire response — not an audit”；联系 10 家 CPA 审计所 / vCISO / GRC 实施顾问求转介，并以 $500–1,500 固定价向 3 家潜在客户报一次；拿到 1 个付费单再考虑买模板包或 AI 工具，否则换客户群而非硬撑。\n\n10. 核验来源\n\n[1] Truvo Cyber 安全问卷与信任中心服务页（服务范围、答案库、提交包、交付周期）：https://truvocyber.com/services/security-questionnaire-services\n[2] Securilix TrustOps 托管问卷应答服务（£1,500/月起、50→300 题、24 小时、案例）：https://securilix.co.uk/\n[3] GetSOC2「Do you need to be a CPA firm?」（CPA 与非 CPA 可做事项对照表、独立性规则）：https://getsoc2.ca/do-you-need-to-be-a-cpa-firm-for-soc-2\n[4] AICPA & CIMA 官方 SOC Suite of Services（SOC 2 标准、2027 TSC 修订草案、报告使用限制）：https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2\n[5] Sacra Vanta 公司数据（2026-11 ARR $4 亿、20,000+ 客户、问卷自动化纳入套餐）：https://sacra.com/c/vanta\n[6] Risk Publishing SOC 2 平台对比（市场 $8.5 亿→$27 亿、89% 买家要求、平台与审计定价）：https://riskpublishing.com/soc-2-compliance-automation-platform-comparison\n[7] UpworkMRR SOC 2 自由职业者榜单（204 人、典型 $47/h、$3.1k–19k/月，2026-12-12 更新）：https://www.upworkmrr.com/skills/SOC%202\n[8] vCISO Agents 企业安全信任服务（200 题问卷、5 日截止、答复库与信任中心、2–3 日交回）：https://vcisoagents.com/services/enterprise-security-trust\n\n数据口径说明：以上平台收入、客单价与市场规模来自第三方统计与服务方公开页，均为参考数据，不等于任何个人的实际收入；审计费、平台订阅费与应答服务费是三个不同市场，切勿混算。",
+      "startedAt": "2026-12-13T11:37:32+08:00",
+      "finishedAt": "2026-12-13T11:37:32+08:00",
+      "duration": "0s",
+      "sourceThread": "workbuddy-daily-niche-research",
+      "labels": [
+        "daily",
+        "niche-industry",
+        "opc",
+        "digital-nomad",
+        "security-questionnaire",
+        "soc2",
+        "grc",
+        "compliance-ops"
+      ],
+      "nextSteps": [
+        "1–2 天：用 AICPA SOC 2 官方页面、CSA CAIQ 模板与 SIG 样例做一张「10 道高频题 → 控制 → 证据」映射表，并访谈 3 位 SaaS 创始人确认问卷痛点；至少 2 家说被问卷拖慢才继续。",
+        "2–3 天：给一家真实客户试答 1 份 20–30 题问卷，交付已填问卷、答案库样例与 GAP 清单，记录工时与可复用比例；复用率 >60% 且客户愿意签字确认则继续。",
+        "3 天：做一页明确写「not an audit」的服务页，联系 10 家 CPA 审计所 / vCISO / GRC 顾问求转介，并以 $500–1,500 固定价向 3 家潜在客户报价；拿到 1 个付费单后再买模板或 AI 工具。"
+      ],
+      "artifacts": [
+        {
+          "label": "Truvo Cyber 安全问卷与信任中心服务页（答案库、提交包、交付周期）",
+          "path": "https://truvocyber.com/services/security-questionnaire-services"
+        },
+        {
+          "label": "Securilix TrustOps 托管应答服务（£1,500/月起、50→300 题、24 小时、案例）",
+          "path": "https://securilix.co.uk/"
+        },
+        {
+          "label": "GetSOC2：CPA 与非 CPA 可做事项对照表及独立性规则",
+          "path": "https://getsoc2.ca/do-you-need-to-be-a-cpa-firm-for-soc-2"
+        },
+        {
+          "label": "AICPA & CIMA 官方 SOC Suite of Services（含 2027 TSC 修订草案）",
+          "path": "https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2"
+        },
+        {
+          "label": "Sacra Vanta 公司数据（2026-11 ARR $4 亿、20,000+ 客户）",
+          "path": "https://sacra.com/c/vanta"
+        },
+        {
+          "label": "Risk Publishing SOC 2 平台对比（市场规模、89% 买家要求、定价）",
+          "path": "https://riskpublishing.com/soc-2-compliance-automation-platform-comparison"
+        },
+        {
+          "label": "UpworkMRR SOC 2 自由职业者榜单（204 人、典型 $47/h、收入区间）",
+          "path": "https://www.upworkmrr.com/skills/SOC%202"
+        },
+        {
+          "label": "vCISO Agents 企业安全信任服务（200 题问卷、5 日截止、2–3 日交回）",
+          "path": "https://vcisoagents.com/services/enterprise-security-trust"
+        }
+      ],
+      "sourceFile": "runs-workbuddy/2026-12-13/niche-opc-industry.json"
+    },
     {
       "date": "2026-12-06",
       "taskId": "niche-opc-industry",
