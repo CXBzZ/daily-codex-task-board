@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>2026-12-13 · Daily Codex Task Board</title>
+    <link rel="stylesheet" href="../assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="../index.html">Daily Codex Task Board</a>
+    </header>
+    <div class="app-shell">
+      <aside class="agent-sidebar">
+        <nav class="agent-tabs" aria-label="Agents"><a aria-current="page" href="../index.html"><strong>Codex</strong><span>Codex automation agent</span></a><a  href="../workbuddy.html"><strong>WorkBuddy</strong><span>WorkBuddy automation agent</span></a></nav>
+      </aside>
+      <main><section class="page-title">
+      <p class="eyebrow">Day</p>
+      <h1>2026-12-13</h1>
+      <p class="lede">1 Codex automation result recorded.</p>
+    </section>
+    <div class="run-grid"><article class="run-card">
+      <div class="run-card-header">
+        <div>
+          <a class="task-link" href="../tasks/niche-profit-industry.html">每日小众赚钱行业科普</a>
+          <p class="meta-line"><span>Date</span><a href="../days/2026-12-13.html">2026-12-13</a></p>
+        </div>
+        <span class="status success">Success</span>
+      </div>
+      <p class="summary">今日细分行业是面向海外小型开源项目、独立开发者和小型 SaaS 的 GitHub Actions 构建产物溯源证明（artifact attestation）与发布前核验服务，属于中国境内可远程承接的海外市场。它适合在客户授权的测试仓库内以固定范围、最小权限和证据化交付做 OPC/数字游民试单，但绝不是安全审计、认证或供应链安全保证。</p>
+      <div class="details">## 行业是什么，为什么小众
+
+这是为软件发布流程补一段“产物从哪里来、由哪个工作流构建、能否被验证”的技术交付：盘点可发布的二进制/容器镜像，调整 GitHub Actions 工作流的最小权限，接入 `actions/attest` 生成 build provenance 或 SBOM attestation，并用 `gh attestation verify` 做发布前复核，最后交付变更说明、验证记录和回滚/交接清单。GitHub 官方把 artifact attestation 定义为建立构建产物来源与构建方式的证据；它是 CI/CD 与软件供应链安全交叉处的窄环节，因此比“搭一条 CI/CD”更小众。
+
+本日选题是“中国境内可做的海外市场”，而不是把海外软件规则当作中国监管要求。目标是英语开源项目、独立开发者、开发者工具与小型 SaaS 的公开发布仓库；不是涉密项目、金融/医疗高敏感系统或要求正式安全认证的采购项目。
+
+## 需求场景、客户与工作流
+
+典型客户包括：准备发布 CLI、桌面软件、SDK、npm 包、容器镜像的独立开发者；需要对外说明构建来源的小型开源维护者；以及有 GitHub Actions 发布流程但缺少可验证发布证据的轻量 SaaS 团队。GitHub 文档说明，attestation 可用于二进制和容器等产物；但 Free/Pro/Team 计划的私有或内部仓库不可用，私有/内部仓库需要 GitHub Enterprise Cloud，这一步要在售前先筛掉。
+
+一单可采用以下工作流：
+1. 客户书面确认仓库、产物、允许的只读/临时权限与测试窗口；服务者只在测试分支或 fork 盘点 workflow、artifact 与现有 secrets 使用点。
+2. 写出“哪些产物、哪个构建 job、所需最小 `permissions`、第三方 action 引用”清单；GitHub 建议显式声明 `GITHUB_TOKEN` 所需最小权限，并对第三方 action 优先使用完整 commit SHA 固定。
+3. 在客户批准的测试 workflow 中加入 attestation；运行构建，使用 GitHub CLI 验证产物与来源信息；记录失败原因和复测截图/命令结果。
+4. 交付 PR/补丁、变更台账、验证报告、回滚说明和客户管理员的发布前 checklist。客户自行保管生产 secrets、组织管理员权限与最终发布按钮。
+
+## 收入如何产生与报价口径
+
+收入来自固定范围的发布前核验包（单仓库/单一种产物/一次复测）、按新增产物类型或额外 workflow 计费的加项，以及非敏感的月度复核/交接文档更新。公开平台 Fiverr 的 CI/CD 类目显示典型服务约 US$80–90；一个 GitHub Actions/GitLab CI 公开挂单的 Basic/Standard/Premium 为 US$80/180/400。这是相邻通用 CI/CD 服务的公开挂牌样本，不是本细分服务的成交价、更不是收入承诺。
+
+以 2026-12-13 查询到的 1 USD 约合人民币 6.67 元作粗略换算，极小范围试单可参考约 US$80–180（约人民币 530–1,200 元）；包含多产物、文档与复测的固定范围包可参考约 US$180–400（约人民币 1,200–2,700 元）。实际报价取决于代码语言、是否已有可重复构建、仓库/计划是否支持 attestation、客户时区、返工与保密要求。月收入必须从已签约项目、可交付工时、平台抽成、收款费用、税费和返工成本倒推，不能由上述挂牌价格外推。
+
+## 入门门槛与成本
+
+技能：英文技术阅读与异步书面沟通；Git、GitHub Actions YAML、构建产物与 GitHub CLI；理解最小权限、commit SHA 固定、SBOM/构建 provenance 的边界。设备/软件：一台开发电脑、隔离浏览器 profile、GitHub 测试仓库和 GitHub CLI；不应购买或保存客户 secrets。时间成本：先用公开 demo 仓库完成一次“构建—attest—verify—回滚”演练，再以 1 个仓库、1 类产物、1 次复测售卖试单。资金门槛低，但需要留出英语沟通、时区重叠、平台抽成与专业责任保险/法务咨询（若客户要求）的预算。
+
+## 中国境内承接海外市场：合规执行
+
+获客可从 GitHub 公开项目、开发者社区、英文技术内容、Upwork/Fiverr 等合规平台或独立站开始；不得群发垃圾邮件或冒充 GitHub 官方。合同/订单应明确：服务对象、仓库范围、测试环境、数据不留存、客户批准节点、验收证据、返工次数、责任上限、知识产权和保密条款。收款使用本人/主体可合规收取的渠道，保留合同、发票/收据、平台订单和银行流水；不要使用虚假贸易背景、代收代付或虚拟币规避监管。
+
+税务与外汇不能一概而论：在中国境内的居民个人对境内外所得依法纳税；取得境外所得应按适用规则申报，国家税务总局材料提示一般在取得次年 3 月 1 日至 6 月 30 日申报。若以个体工商户/公司承接，还应按自身经营、发票与税种规则向主管税务机关或专业人士确认。外汇管理资料强调银行会审核交易真实性、合规性和合理性；因此订单、合同、交付物和收款信息要一致。
+
+数据/隐私与安全：workflow、构建日志、SBOM、二进制和源码可能包含源代码、个人信息或密钥线索。只接受书面授权、最小权限、脱敏测试项目；不下载生产数据库、不导出 secrets、不保存日志/源代码；交付后按约定删除临时文件。语言与时区是现实门槛：需要读懂英文平台规则、用英文描述风险；与欧美客户通常需预约 1–2 小时重叠窗口，其余以异步 PR、issue 和录像交接为主。平台规则还要求遵守 GitHub 条款及客户组织的 Actions/安全策略，不能绕过计划限制或以私人账户规避组织治理。
+
+## 为什么适合、又不完全适合 OPC/数字游民
+
+适合 OPC：范围可切成单仓库、单产物、一次复测的项目；交付物可标准化为清单、PR、验证记录和 SOP，固定资产很轻。适合数字游民：大部分工作可远程、异步和版本化完成，不必驻场。
+
+不完全适合之处：它贴近软件供应链安全，英语与 CI/CD 基础不足时极易误配权限；私有仓库计划限制、客户安全审查、保密协议和紧急发布节奏都会降低流动办公弹性。客户若要求渗透测试、7×24 事故响应、正式审计报告、处理生产密钥或保证“不会被供应链攻击”，应拒绝或转介持证/有保险的专业团队。
+
+## 潜在收益、风险与不适合人群
+
+合理预期是先验证“能否稳定交付一个受控仓库的核验包”，而不是承诺月入。假设每月完成 2–4 个约人民币 530–1,200 元的小范围试单，收入毛额可能约人民币 1,060–4,800 元；它尚未扣除平台服务费、收款/换汇费用、软件订阅、税费、获客工时与返工，且没有订单时即为零。更复杂包不能按小单简单倍增，因权限、构建失败和审查成本会迅速上升。
+
+主要风险：误改 workflow 导致发布中断；使用过宽 token 或泄露 secrets；把 provenance 误说成安全认证；私有仓库计划不满足功能前提；跨境收款、税务或客户数据处理留档不足；客户要求接触生产账号。避险方式是测试分支先行、客户管理员确认生产变更、最小权限、完整 SHA 固定、明确验收与回滚、保持交易/税务资料一致。它不适合不愿学习 GitHub Actions/英文文档的人、急于高收益的人、无法承担保密与变更责任的人，或只能依赖客户提供生产管理员和密钥的人。
+
+## 新手可验证的 3 个低成本入门步骤
+
+1. 在自己的公开 demo 仓库做一个可重复构建的 CLI 或容器，按 GitHub 官方示例加入 attestation，并亲自运行验证命令；写一页中文/英文交付 checklist。
+2. 制作“只盘点不改生产”的试单页：限定 1 个公开或客户测试仓库、1 类产物、一次验证和一份问题清单；标明不接触 secrets、不承诺安全认证。
+3. 找 1 个开源维护者或熟人团队，以脱敏测试仓库完成免费/低价演练；让客户管理员自行合并与发布，复盘构建失败、权限、时区和验收证据，再决定是否报价。
+
+## 点评 Agent 审稿
+
+独立点评 Agent 结论：通过，前提是定位为“技术交付与核验”，而非“安全合规服务”。
+
+- 中国境内承接海外市场适配度：4/5
+- OPC/一人公司适配度：4/5
+- 数字游民适配度：4/5
+- 合规风险等级：中
+- 跨境执行风险等级：中
+- 收益口径：克制；Fiverr US$80–90 只是相邻 CI/CD 小单公开样本，不能等同于本细分成交价或收入承诺。
+- 信息来源：较高；核心能力、计划限制与权限边界均以 GitHub Docs 为主，报价样本仅作弱证据。
+- 最该补充的提醒：任何仓库、工作流、构建日志、SBOM 或产物都可能含源代码与密钥线索，必须书面授权、最小权限、脱敏测试；客户自行保留生产密钥、组织管理与最终发布权。
+
+## 核验来源
+
+1. GitHub Docs, Using artifact attestations to establish provenance for builds: https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations
+2. GitHub Docs, Secure use reference: https://docs.github.com/en/actions/reference/security/secure-use
+3. GitHub Docs, Managing GitHub Actions settings for a repository: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository
+4. 国家税务总局，《中华人民共和国个人所得税法》：https://www.chinatax.gov.cn/n810219/n810744/n3752930/n3752974/c3970366/content.html
+5. 国家税务总局，境外所得政策公告：https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c5143076/content.html
+6. 国家外汇管理局，服务贸易外汇管理政策问答：https://www.safe.gov.cn/shaanxi/file/file/20201123/f6cca1a3877f4c19ab763bfb533f6881.pdf
+7. Fiverr, CI/CD 服务公开类目与报价样本：https://www.fiverr.com/categories/programming-tech/devops/ci-cd；https://www.fiverr.com/chaosqk/set-up-your-ci-cd-pipeline-with-github-actions-or-gitlab-ci
+8. USD/CNY 参考汇率（2026-12-13，用于粗略换算，不等于实际结汇价）：https://exchangeratetool.com/usd-to-cny</div>
+      <div class="run-meta">
+        <p class="meta-line"><span>Started</span>13/12/2026, 16:00</p><p class="meta-line"><span>Finished</span>13/12/2026, 16:07</p><p class="meta-line"><span>Duration</span>7m 6s</p><p class="meta-line"><span>File</span><code>runs/2026-12-13/niche-profit-industry.json</code></p>
+      </div>
+      <div class="labels"><span>daily</span><span>industry</span><span>income-education</span><span>china</span><span>opc</span><span>digital-nomad</span><span>overseas-market</span><span>github</span><span>software-supply-chain</span></div>
+      <div class="subsection next-steps"><h3>Next steps</h3><ul><li>在自己的公开 demo 仓库完成一次 build—attest—verify 演练，并记录回滚步骤。</li><li>把试单范围写成单仓库、单类产物、一次复测，明确不接触 secrets 与不提供安全认证。</li><li>以脱敏测试仓库完成一次客户管理员自行发布的演练，再复盘权限、时区与验收证据。</li></ul></div>
+      <div class="subsection artifacts"><h3>Artifacts</h3><ul class="artifact-list"><li><a href="https://docs.github.com/en/actions/how-tos/secure-your-work/use-artifact-attestations/use-artifact-attestations">GitHub artifact attestations 官方说明</a></li><li><a href="https://docs.github.com/en/actions/reference/security/secure-use">GitHub Actions 安全使用参考</a></li><li><a href="https://www.chinatax.gov.cn/chinatax/n810219/n810744/n3752930/n3752974/c5143076/content.html">国家税务总局：境外所得政策</a></li><li><a href="https://www.fiverr.com/categories/programming-tech/devops/ci-cd">Fiverr CI/CD 公开报价类目</a></li></ul></div>
+    </article></div></main>
+    </div>
+    <footer class="site-footer">
+      <span>Generated 13/12/2026, 16:08</span>
+      <span>Source of truth: <code>runs/</code> · <code>runs-workbuddy/</code> · <code>runs-agents/</code></span>
+    </footer>
+  </body>
+</html>
