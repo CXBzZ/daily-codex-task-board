@@ -1,7 +1,72 @@
 {
-  "generatedAt": "2026-12-19T09:04:01.804Z",
+  "generatedAt": "2026-12-29T16:57:49.424Z",
   "timeZone": "Asia/Shanghai",
   "runs": [
+    {
+      "date": "2026-12-30",
+      "taskId": "niche-opc-industry",
+      "agentId": "",
+      "agentName": "",
+      "agentRole": "",
+      "taskName": "每日小众赚钱行业：档案描述与检索指南撰写（Archival Description / Finding Aid）",
+      "status": "success",
+      "summary": "面向没有专职档案员的英美中小机构与私人藏家，远程交付符合 DACS/EAD 标准的馆藏盘点、检索指南（finding aid）、元数据与权威控制以及 ArchivesSpace 数据录入与质检。实物操作为零、开源工具起步、公开远程合同费率 $21–75/h 且由 NHPRC/NEH 资助与馆藏积压驱动，适合能做历史考据与英文专业写作的一人公司或数字游民。",
+      "details": "1. 行业是什么，为什么小众\n一句话定义：面向没有专职档案员的中小机构（历史学会、地方博物馆、大学特藏、非营利组织、宗教与社区档案馆）以及私人/家族藏家，远程交付符合 DACS/EAD 等标准的「馆藏盘点、档案描述与检索指南（finding aid）、元数据与权威控制词表、ArchivesSpace/AtoM 数据录入与质检」的知识服务；不碰实体扫描装盒、不做图书 MARC 套录、不出法律意见。\n\n为什么被忽略：其一，需求词高度分散——finding aid、archival processing、collection survey、authority control、DACS、EAD，普通人几乎不会主动搜索；其二，它夹在「图书馆编目」「档案数字化扫描公司」「博物馆顾问」三个大行业之间，目录和报价常被归入「档案整理/数字化」，外界误以为必须进库房、碰实体档案，实际上大量智识控制（intellectual control）工作可以 100% 远程完成；其三，需求由资助项目（NHPRC/NEH/州图书馆）和馆藏积压触发，而非大众消费，搜索量低但预算真实；其四，国内「按条著录 0.3–4 元/条」的廉价印象，掩盖了海外与高值细分里「规则设计 + 历史考证 + 权威控制 + 检索指南撰写」的专业溢价。\n\n2. 如何运作\n典型客户与触发点：\n- 英美加澳新的小型历史学会、地方/专题博物馆、大学特藏、社区与部落档案馆、非营利组织，通常没有专职档案员，靠志愿者或兼职维持；\n- 触发事件包括：拿到 NHPRC/NEH/州级资助、新捐赠或积压入库导致研究者查不到东西、准备上线公共检索门户、数字化之前需要先建立层级与目录、原馆员离职需要交接规范、私人家族/机构藏家希望把信件与照片整理成可检索目录；\n- 付费方也可能是州档案馆/州历史记录咨询委员会（SHRAB）牵头的跨机构联盟项目，由顾问统一服务多家小馆。\n\n核心交付物（纯数字、可异步）：\n- 馆藏盘点表与基线报告（collection survey form/template、体量测量、加工与保护优先级）；\n- DACS 合规的检索指南 finding aid：馆藏题名与标识、行政/传记史、范围与内容、排列体系、利用与复制限制、引用格式、相关材料、描述控制等；\n- 元数据 schema、本地编目规则、人名/机构名/主题词权威控制与规范记录（如授权名称、别名、历史沿革）；\n- ArchivesSpace / AtoM / CollectiveAccess / PastPerfect 的批量导入文件（CSV/XLSX）与 EAD XML、EAC-CPF 导出；\n- 远程培训、质检报告与上线前数据核对清单。\n\n完整工作流（获客→交付→收款）：\n1) 获客：在 ArchivesGig、SAA 职业板、Simmons SLIS Jobline、机构官网招标页、州档案部门合同公告、博物馆/历史学会协会网络寻找合同与项目；私人客户靠口碑与协会转介；\n2) 范围界定：抽样 10–20 件或 1 个系列，确认馆藏体量（线性英尺/箱数/件数）、标准（DACS/ISAD(G)/本地规范）、目标系统与验收口径，签固定范围 + 修订轮次 + 保密协议；\n3) 资料交接：客户发送清单、扫描件、旧数据库导出或公开目录，不接触实体档案；\n4) 层级整理与著录：按来源原则与原顺序建立 collection/series/file/item 层级，逐层写 DACS 必著与增值元素，做人名/主题词权威控制与历史考证；\n5) 系统录入与导出：在 ArchivesSpace 等系统建资源记录与权威记录，导出 EAD XML 与可检索网页/导入包，做抽样质检；\n6) 复核与收款：客户 1–2 轮复核，交付源文件与说明文档，按里程碑或验收付款。\n\n关键工具与平台：ArchivesSpace（免费开源，默认 DACS，支持 EAD/EAC-CPF/MARCXML/MODS/Dublin Core/METS 及 CSV/XLSX 导入导出，有沙盒与公开培训录像）、AtoM、CollectiveAccess、Omeka、OpenRefine、SAA DACS 在线标准、EAD；获客渠道为 ArchivesGig、Simmons SLIS Jobline、SAA Careers、Upwork（低价段需谨慎）与机构直接招标。\n\n3. 盈利模式\n收入来源与定价方式：\n- 按小时：公开合同中入门级项目编目员 $21–24/h（Jacob's Pillow 远程项目，15–25 h/周）、远程数字档案员 $40/h（Curationist，每月至多 50 小时）、多机构 ArchivesSpace 元数据专家 $35–40/h（内华达州，至多 1,000 小时）、高级远程顾问最高 $75/h（内华达州 NHPRC 资助项目，约 868 小时、顾问费上限 $65,100）；私人/家族收藏与小型机构咨询的市场宣传口径常见 $50–100/h 或 $500–5,000/项目，另有 $75–200/h、$5,000–50,000/项目的商业顾问报价（属营销页口径，仅作上界参考）；\n- 按项目包干：小机构从 collection survey、finding aid 撰写到系统上线按整包报价，更利于控制范围；\n- 按条/按件：中国政府采购公开成交价中，档案文件级目录著录呈三档——机关与一般馆约 0.32–0.6 元/条、地市级综合馆约 0.5–1 元/条、国家重点档案（民国档案，含元数据捕获与双机校对）3.5–4 元/条；高校西文 RDA 全级编目 16–18 元/册、古籍基本元数据+结构标引约 34.83 元/册。但中国这类项目多要求独立法人、禁止分包转包、常驻馆，个人无法直接中标，因此「按条」不是 OPC 的主战场，仅作为价格分层对照；\n- 美国内政部博物馆财产手册 Appendix B 给出全学科平均编目成本约 $3.44/件、$33.52/记录（样本 324 万件），其中历史文献按批著录单记录成本高达 $165.93，说明「记录数≠实物件数」，价值取决于描述层级与考证深度。该手册为 FY1990–FY1992 历史数据，仅作量级参照。\n\n利润空间：开源工具许可费 $0，主要成本是时间、专业学习、保险/营业执照（如内华达州合同要求州营业执照与责任险）、税务与平台费。独立顾问并非 100% 时间可计费，若按 50–65% 计费率估算（此为经验假设，非公开统计），$35–40/h 合同折算全职年毛收入约 $5.5–8 万美元，与 Indeed 汇总的美国档案员平均年薪 $63,756 大体持平；扣除税费、保险与非计费时间后才是净收入。\n\n复购与长期合同：同一机构的增量捐赠、年度数据维护、数字化分阶段后续批次、多机构共享 ArchivesSpace 实例的持续扩展（内华达案例覆盖至少 4 家机构）都带来复购；但资助型合同「contingent upon funding」，资金周期结束即中断，不能假设稳定年单。\n\n4. 入门门槛\n技能：档案整理与描述原则（来源原则、原顺序、层级描述）、DACS 与 EAD、Dublin Core/ISAD(G)、受控词表与权威记录、ArchivesSpace 实操，以及英文专业写作与访谈能力。中高价合同普遍要求 MLIS/档案学或公共史硕士 + 2 年相关经验；入门项目编目可放宽到在读研究生或 1 年经验，并要求熟悉 FRBR、Dublin Core 与具体系统。中国高校高值编目项目则要求 CALIS/国图联合编目中心编目员资格，属于另一套准入体系。\n\n工具：ArchivesSpace 可免费下载使用（机构会员制用于支持开发与获取技术支持，个人练习可用免费沙盒与培训录像）；OpenRefine、LibreOffice、XML/Markdown 编辑器、浏览器即可起步，初期软件费用约 $0–200；若承接美国州级合同，需准备州营业执照与责任险，一次性成本数百美元起。\n\n资金：约 $0–500（不含脱产攻读学位的学费与机会成本）；无库存、无场地、无重型设备。\n\n时间：已有 MLIS 或档案实操经验者，2–6 周完成样例作品集并拿到首个远程合同是现实区间；从零跨专业转入者，通常需要 6–18 个月补齐学位/课程、标准知识与作品集，无法靠几周速成切入中高价层。\n\n5. 为什么适合 OPC / 数字游民\n- 100% 异步、纯远程交付：内华达州两份公开合同都明确写明「may be completed 100% remotely」与弹性工时，只需在约定时区（如太平洋时间工作时段）沟通；交付物是结构化数据、EAD XML 与文档，不需要库房或本地执照；\n- 全球分散客户、时区友好：英美加澳新与欧洲的中小机构、私人藏家高度分散，客户按项目而非按本地服务半径选择人；异步协作天然适配游民作息；\n- 边际成本低、可复用资产：一套 DACS 模板、collection survey 表、控制词表清洗流程、ArchivesSpace 导入脚本可跨机构复用，第 2 个客户起交付效率明显提升；开源软件零许可费；\n- 避开大厂与低价的夹缝：单馆项目通常几十到几百小时，大服务商投标与驻场管理成本不划算，而按条 0.3–0.6 元的低价层又不需要专业顾问，恰好留给一人公司做「规则设计 + 考证 + 检索指南」的高值带；\n- 可产品化延伸：把方法论沉淀为轻量模板包、远程培训与年度元数据维护，形成复购型收入而非纯卖工时。\n\n6. 潜在收益（谨慎，不承诺）\n以下均为公开合同费率、平台汇总与行业报告的参考数据，不等于个人收入；实际收入取决于资质、作品集、获客能力、可计费工时比例与资助周期。\n- 新手阶段（有相关课程/1 年经验、尚无 MLIS）：公开入门远程项目编目 $21–24/h（Jacob's Pillow，15–25 h/周），Payscale 2025-12 的 Photo Archivist 平均约 $18.50/h，Upwork 档案/数字化助理岗位可见 $12–30/h 低价段。按每周 10–20 小时估算，月毛收入约 $720–2,000（约 ¥5,200–14,500），且不稳定；\n- 成熟阶段（MLIS + 2–5 年经验 + ArchivesSpace/DACS 作品集）：远程元数据专家 $35–40/h（内华达州，至多 1,000 小时），远程数字档案员 $40/h（Curationist，每月至多 50 小时）。若满载 30–40 h/周，理论上限约 $4,200–6,400/月；按 50–65% 计费率并扣除税费、保险与非计费销售时间，净额区间大致 $2,100–4,200/月（约 ¥15,000–30,000），属条件性估算而非承诺；\n- 顶级顾问个案：NHPRC 资助的内华达 Archival Consultant 最高 $75/h、约 868 小时、顾问费封顶 $65,100，要求硕士 + 2 年经验、服务至少 4 家机构；这是个案上限，不可外推为常态；\n- 需求侧支撑：NHPRC「Archival Projects」每年资助 10–15 个项目、单项最高 $150,000、周期 1–2 年，明确覆盖「整理与描述馆藏、改造既有描述以便在线检索、创建新的在线 finding aids」；NEH「Rediscovering Our Revolutionary Tradition」单机构最高 $350,000、联合体最高 $750,000，产出明确包含 catalog records、finding aids 与 metadata；ArchivesSpace 会员含哈佛、耶鲁、牛津、剑桥、澳大利亚国家图书馆、中国香港中文大学等全球机构，说明工具生态与潜在客户面真实存在；\n- 中国市场对照：中国人民大学档案事业发展研究中心关于档案产业的调研报道给出年市场规模 1905 亿–2938 亿元、专业档案管理外包超 320 亿元，属二手报道口径且未经原始报告逐项核实；同时该调研指出招标「预算总额下降、项目数增长」、供给同质化与低价竞争，仁通档案毛利率由 44.79% 降至 41.42%。这说明大盘大但单位价格并未上行，也再次解释为何 OPC 应定位于海外资助型合同与高值描述层。\n\n7. 主要风险\n- 市场与资金风险：资助型合同明确「contingent upon funding」，NHPRC FY2026 就曾因预算不确定性取消过一轮申请；政策与拨款节奏直接决定订单量；AI 自动生成 finding aid 草稿与自动著录正在压低初级录入单价；国内政府/高校项目被少数企业重复中标，且预算总额趋降；\n- 技术与平台风险：ArchivesSpace 等系统版本升级（如 4.1.0）或客户迁移至 AtoM/PastPerfect 会使本地模板与导入脚本失效；DACS 与 ISAD(G)、机构本地规范之间存在映射差异；客户提供的旧 Excel/扫描件质量参差，错误一旦导入会污染公共检索系统；\n- 合规与伦理风险：美国州合同往往要求营业执照与责任险，跨境主体还涉及税务与合同适用法；档案常含隐私、医疗、移民、未成年人、劳工或原住民/部落敏感信息，须 NDA、最小权限、加密传输，并在 finding aid 中正确标注访问限制，不得擅自公开或出售相关数据；描述文本的许可（如机构采用 CC BY 4.0）与署名需事先约定；不得自称持牌律师或就版权/访问权出具法律意见；\n- 现金流风险：资助与政府采购多按里程碑、验收或财政年度结算，net-30/60 常见；成交依赖邮件投标与人脉，从投 proposals 到首笔回款可能数月；\n- 质量责任风险：题名、日期、人物关联或权限描述出错会长期影响研究者使用，合同应写明样本先行、1–2 轮复核、责任上限，不承诺「零遗漏」。\n\n8. 不适合的人群\n- 期待零基础两周速成、高月入的人：中高价合同把 MLIS/档案学硕士与 2 年经验写进硬性资格，入门档 $18–25/h 明显低于「快速暴富」预期；\n- 不愿做细碎考据与英文专业写作的人：核心工作是一份份读历史材料、核对人名机构沿革、撰写 scope and content 与 biographical note，重复且要求精确；\n- 想在国内以个人身份直接承接政府档案馆/高校编目外包的人：企业投标、禁止转包分包、常驻馆加工等条款基本堵死个人直接中标通道；\n- 需要稳定月薪与即时现金流的人：项目制、资助周期与验收账期决定收入高度不均匀；\n- 抗拒 NDA、敏感信息边界与责任上限约定的人：此类项目一旦泄露或误公开限制材料，后果远超单笔服务费。\n\n9. 3 个可验证的入门步骤\n步骤 1（1 天，验证技能闭环）：免费下载 ArchivesSpace（或用官方沙盒）并打开 SAA DACS 在线标准，找一个公开馆藏 finding aid 作参照，按 DACS 必著元素（2.1–2.5、3.1、4.1、4.5、8.2）独立重做 1 个 collection + 2 个 series 的样例描述，导出 EAD XML 与 CSV 导入包，连同方法说明放到个人 GitHub/作品集。完成即证明你能跑通「层级整理→著录→系统录入→导出」全链路，成本 $0。\n步骤 2（1–3 天，验证市场准入）：订阅 ArchivesGig 与 Simmons SLIS Jobline，连续查看一周内标注 remote / 可合同制的 finding aid、archival description、metadata、collection survey 岗位，整理成表记录时薪带、学历与经验硬门槛、指定软件；从中挑 3 个真实发布方，发送含「样例链接 + 相关课程/经验 + 可远程交付范围」的简短询问邮件。有回复和面试即说明市场对你开放，无回复则明确缺口在资质还是作品集，成本 $0。\n步骤 3（1–3 天，验证付费意愿）：联系 1 家本地历史学会、小型博物馆、社区档案馆或私人藏家，提供「免费 20 件样本描述 + 一页 collection survey 模板 + 固定范围 10–20 小时付费试点报价（如 $300–600 或等值人民币）」，用书面范围、1 轮修订与 50% 预付成交。拿到预付款并核算实际耗时，即可判断是否值得继续投入，成本 $0–100。\n\n10. 核验来源\n- NHPRC Programs（美国国家档案馆官方：Archival Projects 每年 10–15 项、单项最高 $150,000、明确资助 finding aids 与馆藏描述）：https://www.archives.gov/nhprc/programs\n- SAA Describing Archives: A Content Standard（DACS 官方标准全文与章节结构）：https://www2.archivists.org/standards/DACS\n- ArchivesSpace「Who's Using ArchivesSpace?」（全球成员机构清单）：https://archivesspace.org/about/whos-using-archivesspace\n- ArchivesGig：内华达州图书馆与档案馆远程 Archival Consultant，最高 $75/h、约 868 小时、上限 $65,100、需州营业执照与责任险：https://archivesgig.com/2025/11/20/carson-city-nv-remote-pt-archival-consultant-term-nevada-sate-library-archives-and-public-records/\n- Simmons SLIS Jobline：内华达州远程 Metadata Specialist，$35–40/h、至多 1,000 小时、ArchivesSpace 权威控制：https://slis-jobline.simmons.edu/2026/03/11/metadata-specialist-nevada-state-library-archives-and-public-records-carson-city-nv/\n- Simmons SLIS Jobline：Jacob's Pillow 远程 Project Cataloger，$21–24/h、15–25 h/周、CollectiveAccess 与 Dublin Core/FRBR：https://slis-jobline.simmons.edu/2024/10/28/project-cataloger-jacobs-pillow-remote/\n- Archivists' Connect：Curationist 兼职远程 Digital Archivist，$40/h、每月至多 50 小时、元数据加工与事实核查：https://connect.archivists.org/discussion/seeking-part-time-remote-digital-archivist-at-curationist\n- 中国政府采购网：安徽省档案馆 2026 国家重点档案基础目录体系建设（追加），文件级目录编目含元数据捕获 42.4 万条、限价 3.5 元/条，作为国内按条计价与企业投标门槛对照：https://www.ccgp.gov.cn/cggg/zygg/gkzb/202611/t20261111_27660353.htm",
+      "startedAt": "2026-12-30T00:54:54+08:00",
+      "finishedAt": "2026-12-30T00:57:46+08:00",
+      "duration": "2m 52s",
+      "sourceThread": "workbuddy-daily-niche-research",
+      "labels": [
+        "daily",
+        "niche-industry",
+        "opc",
+        "digital-nomad",
+        "archival-description",
+        "metadata",
+        "cultural-heritage",
+        "cross-border-service"
+      ],
+      "nextSteps": [
+        "免费下载 ArchivesSpace（或用官方沙盒）并对照 SAA DACS 在线标准，重做 1 个 collection + 2 个 series 的样例 finding aid，导出 EAD XML 与 CSV 导入包并发布到个人作品集（1 天，$0）。",
+        "订阅 ArchivesGig 与 Simmons SLIS Jobline，统计一周内 100% remote 的档案描述/元数据岗位门槛与时薪带，并向 3 个真实发布方发送含样例链接的询问邮件（1–3 天，$0）。",
+        "联系 1 家历史学会、小型博物馆或私人藏家，提供免费 20 件样本描述 + 一页 collection survey 模板 + 固定范围 10–20 小时付费试点报价（约 $300–600 或等值人民币），以 50% 预付与 1 轮修订成交（1–3 天，$0–100）。"
+      ],
+      "artifacts": [
+        {
+          "label": "NHPRC Programs：Archival Projects 资助范围与额度",
+          "path": "https://www.archives.gov/nhprc/programs"
+        },
+        {
+          "label": "SAA DACS 档案描述内容标准官方全文",
+          "path": "https://www2.archivists.org/standards/DACS"
+        },
+        {
+          "label": "ArchivesSpace 全球成员机构清单",
+          "path": "https://archivesspace.org/about/whos-using-archivesspace"
+        },
+        {
+          "label": "ArchivesGig：内华达州 100% 远程 Archival Consultant（最高 $75/h）",
+          "path": "https://archivesgig.com/2025/11/20/carson-city-nv-remote-pt-archival-consultant-term-nevada-sate-library-archives-and-public-records/"
+        },
+        {
+          "label": "Simmons SLIS Jobline：内华达州远程 Metadata Specialist（$35–40/h）",
+          "path": "https://slis-jobline.simmons.edu/2026/03/11/metadata-specialist-nevada-state-library-archives-and-public-records-carson-city-nv/"
+        },
+        {
+          "label": "Simmons SLIS Jobline：Jacob's Pillow 远程 Project Cataloger（$21–24/h）",
+          "path": "https://slis-jobline.simmons.edu/2024/10/28/project-cataloger-jacobs-pillow-remote/"
+        },
+        {
+          "label": "Archivists' Connect：Curationist 兼职远程 Digital Archivist（$40/h）",
+          "path": "https://connect.archivists.org/discussion/seeking-part-time-remote-digital-archivist-at-curationist"
+        },
+        {
+          "label": "中国政府采购网：安徽省档案馆 2026 文件级目录编目含元数据捕获（3.5 元/条）",
+          "path": "https://www.ccgp.gov.cn/cggg/zygg/gkzb/202611/t20261111_27660353.htm"
+        }
+      ],
+      "sourceFile": "runs-workbuddy/2026-12-30/niche-opc-industry.json"
+    },
     {
       "date": "2026-12-19",
       "taskId": "niche-opc-industry",
