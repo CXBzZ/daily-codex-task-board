@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>每日小众赚钱行业：信用证交单前不符点复核（L/C Document Discrepancy Review） · Daily Codex Task Board</title>
+    <title>每日小众赚钱行业：SEC Inline XBRL 标签复核与 EDGAR 合规配置 · Daily Codex Task Board</title>
     <link rel="stylesheet" href="../assets/styles.css">
   </head>
   <body>
@@ -16,10 +16,91 @@
       </aside>
       <main><section class="page-title">
       <p class="eyebrow">WorkBuddy Task</p>
-      <h1>每日小众赚钱行业：信用证交单前不符点复核（L/C Document Discrepancy Review）</h1>
-      <p class="lede">134 historical results for <code>niche-opc-industry</code>.</p>
+      <h1>每日小众赚钱行业：SEC Inline XBRL 标签复核与 EDGAR 合规配置</h1>
+      <p class="lede">135 historical results for <code>niche-opc-industry</code>.</p>
     </section>
     <div class="run-grid"><article class="run-card">
+      <div class="run-card-header">
+        <div>
+          <a class="task-link" href="../workbuddy-tasks/niche-opc-industry.html">每日小众赚钱行业：SEC Inline XBRL 标签复核与 EDGAR 合规配置</a>
+          <p class="meta-line"><span>Date</span><a href="../workbuddy-days/2027-01-01.html">2027-01-01</a></p>
+        </div>
+        <span class="status success">Success</span>
+      </div>
+      <p class="summary">SEC Inline XBRL（iXBRL）标签独立质量复核与 EDGAR 合规配置：为美股小市值发行人、境外私人发行人与申报代理做申报前 DQC 规则校验、自定义扩展元素判断、整改改法与 EDGAR Next 账户委托治理。需求由 Rule 405 强制与 DQC 每年 3–4 次规则更新驱动，100% 远程异步、工具近乎零成本、按份或按年包收费且天然复购，适合一人公司与数字游民。</p>
+      <div class="details">1. 行业是什么，为什么小众
+一句话定义：面向美股上市/拟上市公司（尤其是小市值发行人、境外私人发行人与 SPAC），提供 SEC Inline XBRL（iXBRL）标签的独立质量复核、自定义扩展元素（extension）的会计判断、DQC 规则整改与 EDGAR Next 账户委托治理，交付「分级不符点清单 + 具体改法 + 复测通过留痕」，不改财务报表、不出审计或法律意见、不代签代传申报。
+为什么普通人容易忽略：需求藏在 10-K/10-Q 法定截止日前、SEC 公司财务部评论函风险和年度分类标准更新里，客户不会主动搜索&quot;副业机会&quot;；搜索词高度分散（iXBRL tagging、DQC rules、EDGAR Filer Manual、extension element、roll-forward、DEI cover page），US-GAAP 分类标准、维度轴（axis/member）、计算关系（calculation linkbase）等黑话把 perceived 门槛抬得很高；它夹在申报代理（FinPress、EDGARMaster、DataTracks）、披露管理 SaaS（Workiva、DFIN ActiveDisclosure）与审计师之间，没有&quot;新风口&quot;叙事，2021 年强制实施收尾后极少有大众教程，因此竞争密度低但需求每年强制复发。
+
+2. 如何运作
+典型客户与触发点：美国小市值上市公司（smaller reporting company / non-accelerated filer）、以 20-F/40-F 申报的境外私人发行人与中概股、SPAC、小型基金，实际对接人是 CFO、SEC Reporting Manager、财务总监或外部顾问；另一类客户是希望 outsourcing 第二意见的中小型 EDGAR filing agent。需求触发：10-K/10-Q 定稿前、DQC 新规则生效日、收到 SEC 评论函、更换供应商/首次自建标签集、EDGAR Next 年度账户确认临近或委托关系变更。
+核心交付物：① 用 Arelle + DQC 规则集跑出的 EDGAR Filer Manual / EDGAR XBRL Guide 校验报告；② 逐项分级问题清单（阻断级 / 评论函风险级 / 优化级）与具体改法（应选哪个 US-GAAP 标准元素、用哪个维度轴与成员、scale/单位/正负号/期间怎么改、计算关系如何补）；③ 自定义扩展元素必要性与标签/关系审查；④ 客户改完后的复测通过记录与留痕包；⑤ 可选附加：EDGAR Next 账户角色、委托实体（delegated entity）与年度确认清单。
+完整工作流：获客（EDGAR 公开 CIK 与 10-K 封面筛小市值名单定向触达 + 与小型会计师事务所/SEC 律师/申报代理建立转介 + 围绕 DQC 规则生效日写简报）→ 范围确认（NDA + 范围说明书：报表份数、四级附注明细标签是否含、封面页与 pay-versus-performance/内幕交易政策披露是否含、修订轮次上限、交付时点，收 50%–100% 预付）→ 收件（未定稿 iXBRL/EDGAR HTML 草稿，或已公开的 EDGAR accession 用于零保密试审）→ 机器初筛（Arelle + DQC Xule 插件）→ 人工判断（对照 EDGAR XBRL Guide 五级标签：Level 0 封面页、Level 1 报表主体、Level 2 重要会计政策块、Level 3 附注表格块、Level 4 附注逐数明细；核查标准元素 vs 自定义扩展、维度轴误用、计算勾稽、roll-forward、DEI 封面字段）→ 交付分级清单与改法（附定位行号/截图）→ 复测出「零阻断错误」确认函并收尾款；实际传输仍由客户或其 filing agent 完成。
+关键工具与平台：Arelle（免费开源 XBRL 处理器，桌面/CLI/Docker/Python API，内置 SEC EDGAR 与 Inline XBRL 1.0/1.1 校验）、XBRL US Data Quality Committee 规则集与 Xule 插件（GitHub 开源免费）、SEC 官方 EDGAR XBRL Guide / EDGAR Filer Manual / 年度分类标准（免费）、XBRL US Filing Results &amp; Quality Checks（查任意公司历史 DQC 错误）、BluePrint / FinPress / EDGARMaster（客户侧生产与对标工具，非必需）、Login.gov 与 EDGAR Filer Management 仪表板（仅承接账户委托管理时涉及）。
+
+3. 盈利模式
+收入来源与定价方式（按件/按年/按小时，均为基于公开价目的定位建议而非统一定价）：
+- 单份 iXBRL 质量复核（QA）：按 10-K / 10-Q 计件约 $600–$2,500/份，对标平台单独计费的标签附加费约 $1,500–$5,000/份，以及 FinPress 生产价（10-Q 标签 $650、10-K 标签 $800）。
+- 首次标签集搭建与自定义扩展设计 + 季度滚动（roll-forward）：首年建库约 $2,000–$6,000，后续约 $500–$1,500/季。
+- 年度打包（1 份 10-K + 3 份 10-Q + DQC 规则更新跟踪 + EDGAR Next 年度确认提醒）：约 $3,500–$8,000/年，对标 BluePrint BP-Full $3,800/年（Charter Rate）与 FinPress 估算的小市值发行人全年约 $5,000–$8,000 全包成本。
+- 按小时咨询：$100–$180/h（DataTracks 披露平均时薪 $180/hr 属第三方口径；Upwork XBRL 技能页可见 $30–$65/h 离岸低价，因此只有&quot;会计判断 + 监管沟通&quot;能支撑高位费率，纯转换不应按此定价）。
+- DQC 新规则生效日专项体检：$300–$800/次；SEC 评论函整改包：$1,500–$4,000/次。
+利润空间：核心工具成本 $0–$500/年，可选 E&amp;O 责任险约 $500–$2,000/年；单份复核约 4–12 小时，直客无平台抽成，毛利率大致 70%–90%（未扣税与获客摊销），扣除平台费（若走 Upwork 约 10%）、税费后留存约 60%–80%。
+复购与长期合同：天然年度复购——每季 10-Q、每年 10-K，DQC 规则每年约 3–4 次更新（v31 已批准 202 条自动化检查；v32 公开评审 2026-12-01 至 2027-01-15，批准后 90 天内应落地），SEC 分类标准每年更新（2026 版 2026-03-16 生效且各年度版本互不兼容），EDGAR Next 账户年度确认强制；客户更换供应商需重建标签集与扩展关系，切换成本高。
+
+4. 入门门槛
+技能：要能读懂美股财报与附注（US GAAP / IFRS 基础），理解概念、维度轴、成员、计算关系与 iXBRL 五级标签，能读 EDGAR XBRL Guide 和 DQC 规则文档，会用命令行/Python 更佳。学习路径：先吃透 DQC 常见错误类型（用自定义标签替代标准标签、维度轴误用、计算关系缺失、scale/单位/正负号与期间错、报告日期错），再用公开 EDGAR 申报在 Arelle 上复现报错。有财务报告、CPA 或财务数据工程背景者约 2–4 周可上手；零财务基础者需 2–3 个月，建议先补 US GAAP。
+工具：Arelle $0、DQC 规则与 Xule 插件 $0、SEC 分类标准与官方指南 $0、EDGAR 公开申报数据 $0；可选 BluePrint BP-Free $0（含一次最近 10-K 的 AI 试标与 EFM/DQC 校验报告）、BP-Full $3,800/年（仅自营生产才需要）。初期工具成本约 ¥0–1,000。
+资金：启动约 $0–$500（域名/简单落地页/电子签名 + 可选 E&amp;O 保险），无需库存、场地或重型设备。
+时间：从零到第一单通常 3–8 周（公开案例复现 → 1–2 份低价或免费试审 → 转介或直客首单）；若已有会计师、申报代理或上市公司财务人脉，可缩短至 2–4 周。
+
+5. 为什么适合 OPC / 数字游民
+100% 异步、纯文件交付：客户发草稿、你回校验报告与改法清单，无需驻场或频繁实时会议；EDGAR 传输由客户/其 filing agent 完成，你不必抢美东时间 6:00–22:00 的申报窗口，只要把交付约定在截止日前 24–48 小时即可，这对跨时区尤其友好。
+全球客户、美元计价：客户是美国上市公司与境外私人发行人，可远程在任何有网的地方交付，收入以 USD 结算。
+边际成本极低：规则、分类标准与校验器全部免费，同一套 DQC 校验流程可复制到所有客户，第二份起的主要投入是人工会计判断时间。
+可产品化与规则驱动复购：把校验脚本、问题库与改法模板沉淀成 SOP 后按份数而非工时收费；DQC 每年 3–4 次规则更新与年度分类标准变更形成天然的续费触发点，不依赖持续创业式获客。
+责任边界清晰：只做&quot;申报前独立第二意见&quot;，不代签申报、不出审计意见，配合固定范围、修订轮次上限与责任上限即可把单人风险控制在可承受范围；同时因客户切换成本高，容易形成多年期年度关系。
+时区友好度的诚实说明：避开申报当天救火就友好；若承接当天加急，则美东截止日与亚洲时区冲突，应明确拒单或按 48 小时异步交付定价，不要承诺实时 on-call。
+
+6. 潜在收益（谨慎，不承诺）
+以下均为公开参考数据与条件性估算，不等于个人收入，也不构成任何收益承诺。公开可查的需求侧与价格锚点：
+- AICPA 与 XBRL US 2014 年调研（14 家申报代理、覆盖 1,299 家小型上市公司，占小型上市公司 32%）：69% 年付 ≤$10,000 全外包、18% 付 $10,000–$20,000、8% &gt;$25,000、无一超过 $50,000；2017 年复测（1,032 家）：68.6% 年付 ≤$5,500，三年成本下降 45%。注意这是 2014/2017 历史口径，不能直接当 2026 现价。
+- 生产侧现价：FinPress 公开价 10-Q 全标签 30 页 $965、10-K 60 页 $1,355、100 页 $1,675，小市值发行人一年全包约 $5,000–$8,000；BluePrint BP-Full $3,800/年（Charter Rate，标价 $5,000）；EDGARMaster 面向 filing agent 的 XBRL 财报 $275/10-Q、$400/10-K。
+- 真实痛点规模：XBRL International 引述 DQC 发现约 34% 最新 SEC 申报至少含 1 处错误；DQC 2024-03-14 向 SEC 汇报 2023 年约 33,000 份 US GAAP 申报中约 6,500 份（20%）含 DQC 错误，其中 4,300 份来自非加速申报人；约 1,100 份 IFRS 申报中约 390 份（约 35%）含错误——错误集中在中小申报人，正是独立复核的目标客群。
+- 独立顾问费率参照：DataTracks 披露平均时薪 $180/hr（第三方数据库口径）；Upwork 的 XBRL 技能页可见 $30–$65/h 离岸报价；UpworkMRR 2026-12-28 抓取的 10 名 XBRL 技能自由职业者公开月收入最高仅 $114/月（口径为全平台收入而非仅 XBRL）。这说明公开零工平台上纯 XBRL 订单非常稀薄，收入主要来自直客与 B2B 转介，不能按平台均值估算。
+条件性区间（无权威独立顾问收入统计，仅按上述价目与工时假设推算）：
+- 新手阶段（0–6 个月，1–3 个客户、以单份 QA 为主）：约 $500–$2,000/月，前提是每周投入 15–25 小时并至少打通 1 条稳定转介渠道。
+- 成熟阶段（6–24 个月，5–10 家年度打包客户 + 评论函/新规则专项）：约 $4,000–$10,000/月毛利区间，对应约 25–40 份季度申报与 3–6 个专项，需要累积 US GAAP 判断力、零失误口碑与转介网络。
+- 上行取决于客户数量、年费打包率与是否承接高单价扩展/评论函整改；下行压力来自 AI 自动打标与平台免费校验对纯 QA 单价的压缩。
+
+7. 主要风险
+市场风险：强制需求稳定但&quot;跑一遍 DQC 规则&quot;高度可自动化，BluePrint、Workiva、DFIN ActiveDisclosure 等把 AI 标签与校验打包进软件，纯 QA 趋于商品化；AICPA 数据显示小公司外包成本长期下降 45%；2021 年后无新增大批强制客户，市场为存量替换与质量升级；IPO/SPAC 与小市值融资环境变化会影响客户数量与预算。
+技术风险：SEC 年度分类标准更新且各年版本互不兼容（2026 版 2026-03-16 生效），EDGAR Filer Manual Volume II 已更新至 v78、EDGAR XBRL Guide 2026-08 版，DQC 规则 v31 已有 202 条且 v32 仍在评审；规则误判或漏检可能导致客户收到 SEC 评论函、需修正重报，严重时影响 S-3 短式注册表资格与及时向时申报人状态；过度依赖单一插件版本也有风险，须保留规则版本锁定与双轨复核。
+合规风险：Rule 405 下标签正确性责任永远在发行人，顾问不得自称 CPA/审计师或出具审计保证（SEC 未强制审计师对 XBRL 提供保证，DQC 认证是软件级认证且会员名单不含独立个人顾问，绝不宣称&quot;SEC/DQC 认证顾问&quot;）；未定稿财报属重大非公开信息（MNPI），须 NDA、最小权限、加密隔离，禁止把草稿喂给会训练的第三方 AI；美国客户跨境收款涉及预扣税与税务表单（如 W-8BEN-E），需自行核实；EDGAR Next 下若作为被委托实体（delegated entity）代申报，须 Login.gov 个人凭证、MFA、明确角色授权与年度确认，凭证严禁共享，逾期未完成年度确认 3 个月宽限期后账户将被停用并须重提 Form ID。
+现金流风险：10-K/10-Q 申报窗口集中，客户常要求&quot;申报后付款&quot;或 net-30/60；末稿临时改动触发重复复核吞噬利润。对策：100% 预付或 50% 预付 + 交付前结清、固定范围、限 1–2 轮修订、加急加价 20%–50%、不垫付任何第三方或 SEC 费用、合同写明责任上限并购买 E&amp;O 保险。
+
+8. 不适合的人群
+- 不具备 US GAAP / IFRS 财务报表阅读能力、也不愿系统补会计基础的人：纯程序员容易把工作简化成 XML 校验，看不出附注与扩展元素背后的会计判断。
+- 追求&quot;睡后收入&quot;、不愿逐项判断与留痕的人：每份申报都有明确责任，无法完全无人化。
+- 不能承受高责任密度与严格保密约束的人：MNPI、SEC 评论函与 S-3 资格后果真实存在，一次泄露或错标可能毁掉职业信誉。
+- 需要立刻现金流的新手：获客周期 3–8 周、公开平台订单稀薄、前几单金额有限。
+- 想靠&quot;SEC/DQC 认证&quot;背书获客的人：认证只授予软件产品，虚假背书在专业买方圈会直接出局。
+- 主要依赖中文市场、不愿用英文读写技术文档与美元收款的人。
+
+9. 3 个可验证的入门步骤
+步骤 1（第 1–2 天，成本 ¥0）：搭建免费工具链并复现真实错误。安装 Arelle 桌面版、从 GitHub 下载 DQC 规则与 Xule 插件，在 SEC EDGAR 挑 2 家小市值发行人最近一份公开 10-K/10-Q（公开数据无保密问题），对照 EDGAR XBRL Guide 跑 EFM + DQC 校验，并在 XBRL US 公开查询核对这两家历史 DQC 错误；产出 1 页「分级问题清单 + 改法」样例。验证点：能独立说明每个错误的分类标准依据与改法，而不只是贴报错文本。
+步骤 2（第 3–5 天，成本 ¥0–200）：用公开数据做免费体检换反馈与首单线索。从 XBRL US 公布有 DQC 错误的小市值发行人中选 3–5 家，发简短英文邮件/LinkedIn 消息，附其公开申报的 3 条最高优先级问题与改法，不推销、只给可验证结论；同时联系 2–3 家小型 EDGAR filing agent 或服务上市公司的会计师，提出&quot;按份白标复核&quot;合作。验证点：3–5 封里至少 1 封获得回复/转介，或拿到 1 份付费试审（可定价 $300–$500）。
+步骤 3（第 6–14 天，成本 ¥0–500）：产品化并收第一单。把样例整理成 1 页服务页（明确&quot;只做申报前独立复核、不出审计/法律意见、不代申报&quot;）+ 固定范围合同模板 + 校验 SOP，报价 $600–$1,500/份或 $3,500/年起年包，100% 预付、限 1 轮修订、写明责任上限；接下首个付费客户完成交付与复测，拿到「零阻断错误」确认与可公开的匿名案例。验证点：完成一次真实收款与复测闭环；若 14 天内 0 付费但有 3+ 有效询盘，可再验证 2 周；若 0 询盘，应把重心从冷邮件转向转介渠道。
+
+10. 核验来源
+见 artifacts 字段中的 8 条公开链接：SEC Inline XBRL 合规指南、SEC EDGAR Next 年度账户确认指南、XBRL US DQC 规则公开评审页、XBRL International 关于 34% 申报错误率的说明、XBRL.org 转载 AICPA 2017 成本调研、BluePrint 公开定价与成本驱动、FinPress 公开价目、Arelle 官网。</div>
+      <div class="run-meta">
+        <p class="meta-line"><span>Started</span>01/01/2027, 12:10</p><p class="meta-line"><span>Finished</span>01/01/2027, 12:15</p><p class="meta-line"><span>Duration</span>4m 24s</p><p class="meta-line"><span>Source</span>workbuddy-daily-niche-research</p><p class="meta-line"><span>File</span><code>runs-workbuddy/2027-01-01/niche-opc-industry--1210.json</code></p>
+      </div>
+      <div class="labels"><span>daily</span><span>niche-industry</span><span>opc</span><span>digital-nomad</span><span>sec-edgar</span><span>xbrl</span><span>compliance-review</span><span>us-equities</span></div>
+      <div class="subsection next-steps"><h3>Next steps</h3><ul><li>第 1–2 天：安装 Arelle 与 DQC 规则/Xule 插件，从 SEC EDGAR 挑 2 家小市值发行人公开 10-K/10-Q 跑 EFM + DQC 校验并核对历史错误，产出 1 页分级问题清单与改法样例（¥0）。</li><li>第 3–5 天：向 XBRL US 公布有 DQC 错误的 3–5 家小市值发行人发免费体检邮件（附 3 条最高优先级问题与改法），并联系 2–3 家小型申报代理/会计师谈白标复核（¥0–200）。</li><li>第 6–14 天：上线 1 页服务页与固定范围合同（只做申报前复核、100% 预付、限 1 轮修订、责任上限），$600–$1,500/份或 $3,500/年起年包，完成首单收款与复测闭环（¥0–500）。</li></ul></div>
+      <div class="subsection artifacts"><h3>Artifacts</h3><ul class="artifact-list"><li><a href="https://www.sec.gov/corpfin/operating-company-inline-xbrl-filing-tagged-dataoperating-company-inline-xbrl-filing">SEC：运营公司 Inline XBRL 提交要求与分阶段实施（Rule 405 / Reg S-T）</a></li><li><a href="https://www.sec.gov/submit-filings/filer-support-resources/how-do-i-guides/complete-annual-confirmation-edgar-account">SEC：EDGAR Next 账户年度确认操作指南（季度截止日与 3 个月宽限期后果）</a></li><li><a href="https://xbrl.us/home/priorities/data-quality/rules-guidance/public-review/">XBRL US：DQC 验证规则公开评审（v32 八条新规则，批准后 90 天内落地；Arelle + Xule）</a></li><li><a href="https://www.xbrl.org/?p=8376/">XBRL International：DQC 发现约 34% 最新 SEC 申报至少含 1 处标签错误</a></li><li><a href="https://www.xbrl.org/news/aicpa-findings-reveal-45-drop-in-xbrl-costs-for-small-companies/">XBRL.org / AICPA：2017 年 1,032 家小公司调研，68.6% 年付 ≤$5,500、成本降 45%</a></li><li><a href="https://www.blueprint-filing.com/xbrl-tagging-cost">BluePrint：iXBRL 定价与成本驱动（BP-Free $0、BP-Full $3,800/年）</a></li><li><a href="https://www.finpress.com/edgar-filing-cost">FinPress：EDGAR 与 iXBRL 公开价目（10-Q $650、10-K $800、小市值全年 $5,000–$8,000）</a></li><li><a href="https://www.arelle.org/">Arelle：免费开源 XBRL 处理器，支持 SEC EDGAR 与 Inline XBRL 1.0/1.1 校验</a></li></ul></div>
+    </article><article class="run-card">
       <div class="run-card-header">
         <div>
           <a class="task-link" href="../workbuddy-tasks/niche-opc-industry.html">每日小众赚钱行业：信用证交单前不符点复核（L/C Document Discrepancy Review）</a>
@@ -12822,7 +12903,7 @@ GEO（Generative Engine Optimization，生成式引擎优化），也叫「AI �
     </article></div></main>
     </div>
     <footer class="site-footer">
-      <span>Generated 01/01/2027, 01:04</span>
+      <span>Generated 01/01/2027, 12:15</span>
       <span>Source of truth: <code>runs/</code> · <code>runs-workbuddy/</code> · <code>runs-agents/</code></span>
     </footer>
   </body>
